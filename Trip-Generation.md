@@ -7,6 +7,8 @@ The Trip Generation spreadsheet is organized into the following tabs:
  - **Trip Rates** contains the trip rates formatted for the **Calculated Trips** tab, but these are unadjusted
  - **Zonal Adjustment** contains the adjustment parameters from **Inputs** or can be manually changed
  - **Calculated Trips** contains the total trips (households &times; trip rates) for each purpose, multiplied by the related Zonal Adjustment
+ - **Skagit Co Balance** performs P-A balancing on the calculated trips, such that the total Productions are equal to the total Attractions. Non-Home-based productions are set equal to the Non-Home-based attractions for each TAZ, because NHB trips are not produced in the household TAZ.
+ - **Skagit Co Export** is formatted for copying directly into Visum
 
 ### Land Use
 
@@ -31,7 +33,7 @@ The [Survey folder](https://github.com/RSGInc/scog_model/tree/main/1-Survey) con
  - **NHB Trip Adjustment** adjusts the number of Non-Home-based trips to account for commercial vehicle travel not captured in the household travel survey	
  - **HBO Trip Adjustment** is a factor applied to Home-based Other trips
 
-**Auto Occupancy Factors** are used to convert person-trips to vehicle trips and were calculated using data from the _2008 North Sound Travel Survey_ for Skagit County households.
+**Auto Occupancy Factors** are used to convert person-trips to vehicle trips and were calculated for each household group and trip purpose using data from the _2008 North Sound Travel Survey_ for Skagit County households. Auto occupancy is defined as the average number of people traveling on trips in household vehicles.
 
 The **Zonal Adjustment** tab applies the overall parameters shown above and can be used to manually adjust trip generation per zone.
 
