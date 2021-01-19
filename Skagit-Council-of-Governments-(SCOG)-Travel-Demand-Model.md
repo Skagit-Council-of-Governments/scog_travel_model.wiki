@@ -2,7 +2,7 @@ The SCOG Model was updated in 2020 using 2018 as the base year and projecting ou
 
 ### Model TAZs
 
-[[/images/model_zones.jpg|Map of model TAZs]
+[[/images/model_zones.jpg|Map of model TAZs]]
 
 ### Modeled 2018 Traffic Volumes
 
