@@ -1,10 +1,12 @@
 ## Importing Trip Generation results into Visum
 
  - Open the version file in Visum
- - Right-click on Zones, then click List
+ - Right-click on **Zones**, then click List
  - On the menu bar, click List (Zones), then Open Layout. Open the `ModelFiles` folder and select the `LanduseInput.lla` file.
+	- [[/images/tripgen_open_zones_layout.png|Screenshot of the List (Zones) menu]]
  - Open the Trip Generation workbook and copy the contents of the Skagit Co Export tab 
  - At the top of the table, click the clipboard icon to paste contents into the Zones data
+	- [[/images/tripgen_paste_zones.png|Screenshot of the Zones list toolbar]]
 	
 ## Updating the Externals matrix
 
