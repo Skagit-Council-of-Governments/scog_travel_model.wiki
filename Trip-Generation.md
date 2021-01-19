@@ -25,6 +25,9 @@ Households are grouped into bins by number of persons (1, 2, 3, 4+) and number o
 
 **Household trip rates** were calculated for each household cross-classification group using the [_Whatcom Regional Transportation Study (2018)_](https://wcog.org/data/travel-surveys/). As of early 2021, a Skagit County household travel survey was delayed due to the COVID-19 pandemic. The most recent household travel survey available for Skagit County at the time of development was the _2008 North Sound Travel Survey_ (Whatcom, Skagit, and Island counties).
 
+[[/images/tripgen_trip_rates_base.png|Table of trip rates from Whatcom survey]]
+_Trip rates calculated from the Whatcom Regional Transportation Study (unadjusted)_
+
 The [Survey folder](https://github.com/RSGInc/scog_model/tree/main/1-Survey) contains instructions and R code for processing a household travel survey using the same format as the 2018 Whatcom survey conducted by RSG. 
 
 ### Parameters
@@ -33,9 +36,15 @@ The [Survey folder](https://github.com/RSGInc/scog_model/tree/main/1-Survey) con
  - **NHB Trip Adjustment** adjusts the number of Non-Home-based trips to account for commercial vehicle travel not captured in the household travel survey	
  - **HBO Trip Adjustment** is a factor applied to Home-based Other trips
 
-**Auto Occupancy Factors** are used to convert person-trips to vehicle trips and were calculated for each household group and trip purpose using data from the _2008 North Sound Travel Survey_ for Skagit County households. Auto occupancy is defined as the average number of people traveling on trips in household vehicles.
+**Auto Occupancy Factors** are used to convert person-trips to vehicle trips and were calculated for each household size bin and trip purpose using data from the _2008 North Sound Travel Survey_ for Skagit County households. Auto occupancy is defined as the average number of people traveling on trips in household vehicles.
+
+[[/images/tripgen_auto_occ_factors.png|Table of Auto Occupancy Factors]]
+_Auto Occupancy Factors calculated from the North Sound Travel Survey_
 
 The **Zonal Adjustment** tab applies the overall parameters shown above and can be used to manually adjust trip generation per zone.
+
+[[/images/tripgen_productions_attractions_base.png|Adjusted Productions and Attractions]]
+_Trip Rates (Productions and Attractions) adjusted for Auto Occupancy_
 
 ## Trip Purposes
 

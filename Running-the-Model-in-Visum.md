@@ -16,7 +16,8 @@ The steps for importing an external trips matrix into Visum are:
 
  - Open the Matrices tab on the left side of the screen
  - Delete matrix number 4 XXod
- - Open the procedure sequence 
+ - Open the procedure sequence. The Group Load External Trips contains the relevant procedures.
+	- [[/images/externals_procedure.png|External Trips procedures]]
  - On line 15, double click on the Reference Objects cell for OMX Import. Select the desired OMX file to import.
  - On line 14, activate the Group Load External Trips
  - Right-click on line 14 and select Define as procedure to be run next
