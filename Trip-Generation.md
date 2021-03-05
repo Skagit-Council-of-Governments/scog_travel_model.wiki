@@ -60,9 +60,5 @@ Each purpose is later assigned in Visum as a separate demand segment.
 External trips (where any trip end is outside of internal model TAZs) are not generated in the spreadsheet. External trip matrices were created by disaggregating passively-collected smartphone location data from large districts to model TAZs. The resulting matrix was scaled to match traffic counts at the model external stations.
 
 ## Importing Trip Generation Outputs to Visum
- - Open the version file in Visum
- - Right-click on Zones, then click List
- - On the menu bar, click List (Zones), then Open Layout. Open the `ModelFiles` folder and select the `LanduseInput.lla` file.
- - Open the Trip Generation workbook and copy the contents of the **Skagit Co Export** tab 
- - At the top of the table, click the clipboard icon to paste contents into the Zones data
+See the **Running the Model** page for instructions on [importing trip generation outputs to Visum](https://github.com/RSGInc/scog_model/wiki/Running-the-Model-in-Visum#importing-trip-generation-results-into-visum).
 
