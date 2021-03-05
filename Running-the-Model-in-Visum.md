@@ -26,5 +26,9 @@ The steps for importing an external trips matrix into Visum are:
  - Right-click on line 1 and select Define as procedure to be run next
 
 ## Run Procedure Sequence
+ - Open the Procedure Sequence tab or in the top menu click Calculate > Procedure Sequence
  - Verify that the Variant/File column has correct paths to filter files, such as `TSysCar.fil`, which are located in `4-Visum/ModelFiles`.
- - Visum will perform Trip Distribution and Assignment
+ - Confirm that the arrow in the Execution column is set to execute line 1 first
+ - Check that line 14 Group Load External Trips is deactivated
+ - Click the green "play" icon :arrow_forward: to start the procedure sequence
+ - Visum will perform network checks, Trip Distribution, and Assignment
