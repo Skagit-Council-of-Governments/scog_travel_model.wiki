@@ -13,7 +13,7 @@ Attribute | Description
 No | Zone number
 ACS_AvgHHSize | Average HH Size from ACS Tract
 ACS_AvgHHSize_BG | Average HH Size from ACS Block Groups
-HOUSINGUNITSS | Number of households based on census data
+HOUSINGUNITS | Number of households based on census data
 HHINC | Household Income
 HHPOP | Household Population
 HHSIZE | Average Household Size
