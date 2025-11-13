@@ -32,7 +32,7 @@ If not using GitHub, the static model files are available as a zip file from the
 
 The `1-Inputs_Preparation` folder contains Python notebooks used to process survey and Replica data and obtain Census data. 
 
-`SCOG_Model_2022` contains the model itself and follows Visum's project layout.
+`SCOG_Model_2022` contains the model itself and follows Visum's project layout. Some of these folders are created by the PTV Visum software and may not be included in the initial download.
 
 | File/Folder | Purpose |
 |--|--|
@@ -43,22 +43,12 @@ The `1-Inputs_Preparation` folder contains Python notebooks used to process surv
 | :file_folder: Modifications | Visum modification files|
 | :file_folder: Outputs | Empty folder for script outputs |
 | :file_folder: Procedures | Visum procedure sequences |
-| :file_folder: Scenarios | |
+| :file_folder: Scenarios | Visum folder created to store calculated results |
 | :file_folder: SharedData | Custom Scripts and [Model Parameters](/Model-Parameters) |
 | :file_folder: Temp | Visum temporary files |
-|SCOG_Model_2022.vpdb | |
+|SCOG_Model_2022.vpdb | Visum project database |
 |SCOG_Model_2022.vpdbx | Visum Project file |
 |SCOG_Model_2022Base.ver | Visum Base version file (do not edit) |
-|VISUMProject.pfd | |
-
-## Running the Model in Visum 2024
+|VISUMProject.pfd | Visum project settings|
 
 Double-click **SCOG_Model_2022.vpdbx** to launch the Visum project. Users should avoid opening or editing the base version file (SCOG_Model_2022Base.ver) as this can corrupt the project.
-
-If a newer version of Visum is installed, you may need to right-cick on the vpdbx file and open with PTV Visum 2024 to run the model as-built.
-
-IMPORTANT: This model was calibrated and built in Visum 24. It will run in newer versions of Visum, but once it is opened in a newer version, that installation cannot be used in Visum 24 anymore. Results may vary slightly when running in newer versions of Visum.
-
-[[/images/Project-Scenarios.png | Scenarios tab of Visum project manager interface]]
-
-The 2022 Base, 2045 No Build, and 2050 No Build scenarios are displayed in the project manager interface. The scenarios may be run simultaneously if all are marked active or the user can run a single scenario by marking only . Click the green play icon to calculate all active scenarios.

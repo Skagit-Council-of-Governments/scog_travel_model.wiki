@@ -24,10 +24,9 @@ This folder contains Visum filters for various network objects. These are used d
 Filter | Description
 -- | --
 AllZones.fil | Zone No > 0
-CountsOnly.fil | Link Count > 0 _TODO_
 ExternalZones.fil | Zone No >= 1000
 InternalZones.fil | Zone No < 1000
-NodeVDF.fil | Node ControlType == 
+NodeVDF.fil | Node ControlType is 5, 20, or 43 (Stop control)
 TSysCar.fil | TSysSet contains "C" (Cars are allowed)
 
 #### HH_Submodel
@@ -52,13 +51,13 @@ NumberOfVehiclesModel_MNL.csv | Model coefficients for classifying households by
 
 #### External
 
-The External folder contains inputs for External model trips
+The External folder contains inputs for External model trips. The XX matrices in OMX format have been imported to Visum. The Replica XX trips are currently used in the model and resulted in better calibration to more recent counts, although the 2019 passive data is also available here.
 
 File | Description
 -- | --
 Ext_Sta_Summary.csv | Contains external auto trip inputs used in the model for each external station
-SCOG_Replica_XX_trips.omx | Base year XX matrix in OMX format, developed from Replica data
-SCOG_base_XX_trips.omx | Base year XX matrix in OMX format, developed from passive data collected in 2019
+SCOG_Replica_XX_trips.omx | Base year XX matrix in OMX format, developed from Replica data 
+SCOG_base_XX_trips.omx | Base year XX matrix in OMX format, developed from passive data collected in 2019 (not used in model)
 
 #### Reports
 
@@ -66,8 +65,9 @@ The Reports folder contains :
 
 File | Description
 -- | --
-calrepinfo.csv | List of queries for reporting model error by Area Type, Functional Class, AADT, and Screenlines
-SCOG_Counts_07142025/Auto_Counts_additionaljoins7-23_ext.csv | Count data input including external station counts
+Counts/calrepinfo.csv | List of queries for reporting model error by Area Type, Functional Class, AADT, and Screenlines
+Counts/Auto_Counts.csv | Count data input including external station counts
+Template/ | Contains CSV format templates for Reporting outputs
 
 #### Scripts
 

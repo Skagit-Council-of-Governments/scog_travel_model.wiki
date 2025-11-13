@@ -26,7 +26,8 @@ Emp_Resource | Resource (Agriculture and Mining) Employment
 Emp_Retail | Retail Employment
 Emp_WTCU | Warehouse, Transportation, Communications, Utilities Employment
 Emp_Self | Other Employment
-TotEmp | Total Employment
+TotEmployment | Total Employment
+TotPopulation | Total Population
 EXT_AUTO_GROWTH | Annual growth rate of external auto trips (imported from External Station Summary input)
 
 ### Roadway Network
