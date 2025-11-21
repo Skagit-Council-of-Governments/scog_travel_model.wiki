@@ -8,7 +8,7 @@ The model was built and tested on a server running Windows Server 2016 with 2x I
 
 The model is maintained by RSG in a public [GitHub repository](https://github.com/RSGInc/scog_model) which allows for multiple developers to work on the project simultaneously and roll back to a previous working version.
 
-To keep track of your local changes and allow pushing your changes back to GitHub, we reccomend using [GitHub Desktop](https://desktop.github.com/download/) software.
+To keep track of your local changes and allow pushing your changes back to GitHub, we recommend using [GitHub Desktop](https://desktop.github.com/download/) software.
 
 ### Cloning the Repository
 
