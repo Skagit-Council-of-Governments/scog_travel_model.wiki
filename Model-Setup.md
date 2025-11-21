@@ -44,7 +44,7 @@ The `1-Inputs_Preparation` folder contains Python notebooks used to process surv
 | :file_folder: Outputs | Empty folder for script outputs |
 | :file_folder: Procedures | Visum procedure sequences |
 | :file_folder: Scenarios | Visum folder created to store calculated results |
-| :file_folder: SharedData | Custom Scripts and [Model Parameters](/Model-Parameters) |
+| :file_folder: SharedData | Custom Scripts and [Model Parameters](Model-Parameters) |
 | :file_folder: Temp | Visum temporary files |
 |SCOG_Model_2022.vpdb | Visum project database |
 |SCOG_Model_2022.vpdbx | Visum Project file |
