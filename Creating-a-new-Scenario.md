@@ -49,3 +49,28 @@ When no Procedure parameter set is specified, the model runs with the Procedure 
 
 Global layout gives the user the ability to define the layout of tables and other visualizations in the version file. This can be useful for setting up congestion maps and other ways to view model outputs, and not have to recreate the visualization every time the model is run. This field is optional and will not affect the way the model operates when running.
 
+## Key Attributes
+
+When editing the network, it is important to ensure that key link and node attributes are updated where appropriate. These attributes are critical to the model's representation of the road network.
+
+### Link Attributes
+
+| Attribute | Description |
+| LinkType | VDF Lookup |
+| V0PrT | Free-flow Speed in mph |
+
+#### Link Type Lookups and Volume Delay Function Parameters
+
+| VDF Number | Function | a | b | c |
+| 1 | BPR |||
+| 2 | Conical |||
+| 3 | Conical |||
+| 4 | Conical |||
+
+#### Volume Delay Functions
+
+
+
+### Node Attributes
+
+Additionally, the configuration of turn lanes may be modified by double-clicking a node to access the Junction Editor.
