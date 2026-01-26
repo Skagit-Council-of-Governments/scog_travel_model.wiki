@@ -1,4 +1,11 @@
-# SCOG Model User Guide
+
+[Model Setup](#Model-Setup)
+[Running the Model](#Running-the-Model)
+[Model Inputs](#Model-Inputs)
+[Model Parameters](#Model-Parameters)
+[Model Outputs](#Model-Outputs)
+[Creating a New Scenario](#Creating-a-new-Scenario)
+[Loading a scenario](#Loading-a-Scenario)
 
 ## Model Setup
 
