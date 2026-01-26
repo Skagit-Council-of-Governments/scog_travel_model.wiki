@@ -1,11 +1,15 @@
 
-[Model Setup](#Model-Setup)
-[Running the Model](#Running-the-Model)
-[Model Inputs](#Model-Inputs)
-[Model Parameters](#Model-Parameters)
-[Model Outputs](#Model-Outputs)
-[Creating a New Scenario](#Creating-a-new-Scenario)
-[Loading a scenario](#Loading-a-Scenario)
+[Model Setup](#model-setup)
+
+[Running the Model](#running-the-model-in-visum-2024)
+
+[Model Parameters](#model-parameters)
+
+[Model Outputs](#model-outputs)
+
+[Creating a New Scenario](#creating-a-new-scenario)
+
+[Loading a scenario](#loading-a-scenario)
 
 ## Model Setup
 
@@ -85,8 +89,6 @@ Press the green 'play' button, then 'yes' in the popup window.
 [[/images/Project-Scenarios.png | Scenarios tab of Visum project manager interface]]
 
 The 2022 Base, 2045 No Build, and 2050 No Build scenarios are displayed in the project manager interface. The scenarios may be run simultaneously if all are marked active or the user can run a single scenario by marking only . Click the green play icon to calculate all active scenarios.
-
-## Data Dictionary
 
 ## Model Parameters
 
