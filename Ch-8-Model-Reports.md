@@ -47,6 +47,5 @@ Ratio Level of Service Thresholds
 
 ### Footnotes
 
-6. Florida Department of Transportation. 2023 Multimodal
-    Quality/Level of Service Handbook. January 2023.
-    <https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/planning/systems/systems-management/document-repository/qlos/fdot_qlos_handbook_v6-0_clean_aug-2025_complete-streets-replaced-with-context-based-solutions.pdf?sfvrsn=8c661dac_1>
+6. Florida Department of Transportation. [2023 Multimodal
+    Quality/Level of Service Handbook.](https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/planning/systems/systems-management/document-repository/qlos/fdot_qlos_handbook_v6-0_clean_aug-2025_complete-streets-replaced-with-context-based-solutions.pdf?sfvrsn=8c661dac_1) January 2023.
