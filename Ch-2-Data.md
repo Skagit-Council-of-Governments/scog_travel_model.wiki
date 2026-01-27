@@ -12,7 +12,7 @@ responses collected with the assistance of GPS or smartphone location
 typically result in higher reported household trip rates than older
 recall surveys. 14,657 trips were reported across 4,130 complete
 person-days and after processing results in an average trip rate of 8.16
-trips per household, which is reasonable.[[#note-1]] While the survey was
+trips per household, which is reasonable.[^1](#footnotes) While the survey was
 delayed from 2020 to 2021 to limit the impact of the pandemic, COVID-19
 business restrictions, work-from-home policies, and reduced survey
 participation likely influenced the household travel survey.
@@ -27,7 +27,7 @@ income imputation technique utilizing other household characteristics
 and regional Census data to generally infer household income. This
 imputed income was used in the trip rate estimation but ultimately
 dropped from model trip generation for reasons discussed in section
-[4.1](Technical-4#trip-production-rates).
+[4.1](Ch-4-Household-Submodels#trip-production-rates).
 
 ## Road network
 
@@ -123,7 +123,7 @@ and forecasting and simply understanding travel patterns in a region,
 which can be collected using several different methods. RSG’s passive
 data team assembled a dataset of Location-based Services (LBS) device
 location data, collected by smartphone applications, for devices seen
-inside the Skagit region between September 3 and October 3, 2019.[[#note-2]]
+inside the Skagit region between September 3 and October 3, 2019.[^2](#footnotes)
 The raw time-stamped device locations were filtered to only include
 high-quality devices and processed into an ordered trip list. These
 trips are aggregated into a trip matrix by origin and destination
@@ -165,10 +165,10 @@ scenario year.
 <span id="_Ref219451047" class="anchor"></span>Table 2‑1: Regional
 Socioeconomic Data Summary
 
-#### note-1
-    Typical MPO model household trip rates range from 7.0 to 11.5
+### Footnotes
+
+1. Typical MPO model household trip rates range from 7.0 to 11.5
     trips per household according to *NCHRP Report 716 Travel Demand
     Forecasting: Parameters and Techniques* (2012).
 
-#### note-2
-RSG, prepared for Skagit Council of Governments. [Passive Data Overview: Technical Report.](documents/Skagit_Passive_Data_Overview.pdf) October 2020.
+2. RSG, prepared for Skagit Council of Governments. [Passive Data Overview: Technical Report.](documents/Skagit_Passive_Data_Overview.pdf) October 2020.
