@@ -1,0 +1,4 @@
+- [User Guide](SCOG-Model-User-Guide.md)
+- Technical Documentation
+    - [1. Model Overview](Technical_1.md)
+    - [2. Data](Technical_2.md)

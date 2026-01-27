@@ -68,6 +68,9 @@
 | AM\_VOL | AM Assigned Demand | Float | Calculated |
 | PM\_VOL | PM Assigned Demand | Float | Calculated |
 | OP\_VOL | OP Assigned Demand | Float | Calculated |
+| VOL\_CORR | Volume LOS Corridor ID | Integer | Flag for Reporting |
+| VOL\_CORR\_2 | Volume LOS Corridor ID (secondary)  | Integer | Flag for Reporting |
+| TT\_CORR | Travel Time LOS Corridor ID | Integer | Flag for Reporting |
 
 _* Some of the VISUM attributes are changed for each assignment and retain their values from the prior assignment, typically OP as these trips are assigned last in a model run. Take care when referencing these attributes directly._
 
