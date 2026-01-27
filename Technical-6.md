@@ -78,3 +78,7 @@ style="width:5.50694in;height:3.71389in" />
 <figcaption><p><span id="_Ref218602986" class="anchor"></span>Figure 8:
 Daily Count vs Model Volume Scatterplot</p></figcaption>
 </figure>
+
+[^5]: Florida Department of Transportation and Cambridge Systematics.
+    *FSUTMS-Cube Framework Phase II--Model Calibration and Validation
+    Standards—Final Report*. 2008.

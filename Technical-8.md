@@ -47,22 +47,6 @@ based on the thresholds shown in [Table 8‑1](#_Ref218692460).
 <span id="_Ref218692460" class="anchor"></span>Table 8‑1: Travel Time
 Ratio Level of Service Thresholds
 
-[^1]: Typical MPO model household trip rates range from 7.0 to 11.5
-    trips per household according to *NCHRP Report 716 Travel Demand
-    Forecasting: Parameters and Techniques* (2012).
-
-[^2]: Add reference to 2019 passive data processing report by RSG
-
-[^3]: ITE Trip Generation,
-    <https://www.ite.org/technical-resources/topics/trip-and-parking-generation/>
-
-[^4]: RSG, prepared for Skagit Council of Governments. 2021 Skagit
-    Travel Survey: Final Report. June 2022.
-
-[^5]: Florida Department of Transportation and Cambridge Systematics.
-    *FSUTMS-Cube Framework Phase II--Model Calibration and Validation
-    Standards—Final Report*. 2008.
-
 [^6]: Florida Department of Transportation. 2023 Multimodal
     Quality/Level of Service Handbook. January 2023.
     <https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/planning/systems/systems-management/document-repository/qlos/fdot_qlos_handbook_v6-0_clean_aug-2025_complete-streets-replaced-with-context-based-solutions.pdf?sfvrsn=8c661dac_1>

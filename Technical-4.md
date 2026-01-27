@@ -569,3 +569,6 @@ iteration and current iteration to feedback into the next iteration. The
 congested time skims are averaged as follows:
 
 $`T_{feedback,n} = 0.4*T_{feedback,\ \ n - 1} + 0.6*T_{Cur,n}`$
+
+[^3]: [ITE Trip Generation](https://www.ite.org/technical-resources/topics/trip-and-parking-generation/)
+[^4]: RSG, prepared for Skagit Council of Governments. 2021 Skagit Travel Survey: Final Report. June 2022.

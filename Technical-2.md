@@ -166,3 +166,9 @@ scenario year.
 
 <span id="_Ref219451047" class="anchor"></span>Table 2‑1: Regional
 Socioeconomic Data Summary
+
+[^1]: Typical MPO model household trip rates range from 7.0 to 11.5
+    trips per household according to *NCHRP Report 716 Travel Demand
+    Forecasting: Parameters and Techniques* (2012).
+
+[^2]: RSG, prepared for Skagit Council of Governments. [Passive Data Overview: Technical Report.](documents/Skagit_Passive_Data_Overview.pdf) October 2020.

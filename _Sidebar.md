@@ -1,8 +1,8 @@
-- [User Guide](wiki/SCOG-Model-User-Guide)
-- Technical Documentation
-    - [1. Model Overview](wiki/Technical-1)
-    - [2. Data](Technical-2)
-    - [3. Household Submodels](Technical-3)
+- [[**User Guide**|SCOG-Model-User-Guide]]
+- **Technical Documentation**
+    - [[1. Model Overview|Technical-1]]
+    - [[2. Data|Technical-2]]
+    - [[3. Household Submodels|Technical-3]]
     - [4. Model Parameters](Technical-4)
     - [5. Model Calibration](Technical-5)
     - [6. Model Validation](Technical-6)
