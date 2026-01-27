@@ -13,7 +13,7 @@ per household.
 ## Volume Corridors
 
 The Volume Corridor Summary applies the Florida DOT Quality/Level of
-Service[^6] method to calculate average volumes and Level of Service
+Service[<sup>6</sup>](#footnotes) method to calculate average volumes and Level of Service
 (LOS) along each selected corridor shown in [Figure 9](#_Ref218602531).
 This method compares adjusted model volumes to maximum service volumes
 in the Generalized Service Volume Tables and returns the associated LOS
@@ -45,6 +45,8 @@ based on the thresholds shown in [Table 8‑1](#_Ref218692460).
 <span id="_Ref218692460" class="anchor"></span>Table 8‑1: Travel Time
 Ratio Level of Service Thresholds
 
-[^6]: Florida Department of Transportation. 2023 Multimodal
+### Footnotes
+
+6. Florida Department of Transportation. 2023 Multimodal
     Quality/Level of Service Handbook. January 2023.
     <https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/planning/systems/systems-management/document-repository/qlos/fdot_qlos_handbook_v6-0_clean_aug-2025_complete-streets-replaced-with-context-based-solutions.pdf?sfvrsn=8c661dac_1>

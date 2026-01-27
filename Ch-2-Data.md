@@ -12,7 +12,7 @@ responses collected with the assistance of GPS or smartphone location
 typically result in higher reported household trip rates than older
 recall surveys. 14,657 trips were reported across 4,130 complete
 person-days and after processing results in an average trip rate of 8.16
-trips per household, which is reasonable.[^1](#footnotes) While the survey was
+trips per household, which is reasonable.[<sup>1</sup](#footnotes) While the survey was
 delayed from 2020 to 2021 to limit the impact of the pandemic, COVID-19
 business restrictions, work-from-home policies, and reduced survey
 participation likely influenced the household travel survey.
@@ -123,7 +123,7 @@ and forecasting and simply understanding travel patterns in a region,
 which can be collected using several different methods. RSG’s passive
 data team assembled a dataset of Location-based Services (LBS) device
 location data, collected by smartphone applications, for devices seen
-inside the Skagit region between September 3 and October 3, 2019.[^2](#footnotes)
+inside the Skagit region between September 3 and October 3, 2019.[<sup>2</sup>](#footnotes)
 The raw time-stamped device locations were filtered to only include
 high-quality devices and processed into an ordered trip list. These
 trips are aggregated into a trip matrix by origin and destination

@@ -67,7 +67,7 @@ applied in urban zones to account for differences in travel behavior.
 ## Trip Attraction Rates
 
 In prior versions of the model, SCOG used attraction rates by employment
-category for the PM Peak hour based on ITE’s Trip Generation Report[^3]
+category for the PM Peak hour based on ITE’s Trip Generation Report[<sup>3</sup>](#footnotes)
 for a PM Peak assignment. To update to a daily trip generation model,
 RSG applied daily adjustment factors by trip purpose to scale these peak
 hour rates up to a daily rate. The factors were developed by balancing
@@ -341,7 +341,7 @@ Time of Day and DIrectional Factors for External Trips</p></caption>
 ## Auto Mode Share and Occupancy
 
 Auto mode share and occupancy factors were calculated from the *2021
-Skagit Travel Survey*[^4] for each trip purpose to convert person trips
+Skagit Travel Survey*[<sup>4</sup>](#footnotes) for each trip purpose to convert person trips
 to vehicle trips. Occupancy is the average number of occupants per
 vehicle trip, calculated as the total number of person trips divided by
 total vehicle trips. External trips are generated as vehicle trips and
@@ -568,5 +568,8 @@ congested time skims are averaged as follows:
 
 $`T_{feedback,n} = 0.4*T_{feedback,\ \ n - 1} + 0.6*T_{Cur,n}`$
 
-[^3]: [ITE Trip Generation](https://www.ite.org/technical-resources/topics/trip-and-parking-generation/)
-[^4]: RSG, prepared for Skagit Council of Governments. 2021 Skagit Travel Survey: Final Report. June 2022.
+
+### Footnotes
+
+3. [ITE Trip Generation](https://www.ite.org/technical-resources/topics/trip-and-parking-generation/)
+4. RSG, prepared for Skagit Council of Governments. 2021 Skagit Travel Survey: Final Report. June 2022.

@@ -1,7 +1,7 @@
 ## Validation to FSUTMS Standards
 
 RSG adopted the Florida DOT Florida State Urban Transportation Model
-System (FSUTMS) validation guidelines[^5] to assist in the determination
+System (FSUTMS) validation guidelines[<sup>5</sup>](#footnotes) to assist in the determination
 of a properly validated model. The FSUTMS guidelines have two levels of
 maximum acceptable error: “acceptable” and “preferred.”
 
@@ -77,6 +77,8 @@ style="width:5.50694in;height:3.71389in" />
 Daily Count vs Model Volume Scatterplot</p></figcaption>
 </figure>
 
-[^5]: Florida Department of Transportation and Cambridge Systematics.
+### Footnotes
+
+5. Florida Department of Transportation and Cambridge Systematics.
     *FSUTMS-Cube Framework Phase II--Model Calibration and Validation
     Standards—Final Report*. 2008.
