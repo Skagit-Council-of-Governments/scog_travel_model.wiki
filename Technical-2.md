@@ -29,7 +29,7 @@ income imputation technique utilizing other household characteristics
 and regional Census data to generally infer household income. This
 imputed income was used in the trip rate estimation but ultimately
 dropped from model trip generation for reasons discussed in section
-[4.1](#trip-production-rates).
+[4.1](Technical-4#trip-production-rates).
 
 ## Road network
 

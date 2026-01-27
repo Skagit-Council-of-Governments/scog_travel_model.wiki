@@ -158,7 +158,7 @@ The b and c parameters are listed in [Table 4‑6](#_Ref219461691).
 Internal trip parameters were estimated from the household travel survey
 while external trip parameters were estimated from Replica data. Model
 trip lengths are compared to survey and Replica data in section
-[5.2](#trip-distribution-calibration).
+[5.2](Technical-5#trip-distribution-calibration).
 
 | Trip Purpose       | B Parameter | C Parameter |
 |--------------------|------------:|------------:|

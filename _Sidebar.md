@@ -1,4 +1,4 @@
-- [[**User Guide**|SCOG-Model-User-Guide]]
+- **[[User Guide|SCOG-Model-User-Guide]]**
 - **Technical Documentation**
     - [[1. Model Overview|Technical-1]]
     - [[2. Data|Technical-2]]
