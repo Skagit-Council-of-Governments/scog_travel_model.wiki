@@ -1,5 +1,3 @@
-# Model Parameters
-
 ## Trip Production Rates
 
 RSG initially estimated trip rates directly from household travel survey

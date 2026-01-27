@@ -1,5 +1,3 @@
-# Model Validation
-
 ## Validation to FSUTMS Standards
 
 RSG adopted the Florida DOT Florida State Urban Transportation Model

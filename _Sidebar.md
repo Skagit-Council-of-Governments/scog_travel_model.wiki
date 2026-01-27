@@ -1,10 +1,10 @@
 - **[[User Guide|SCOG-Model-User-Guide]]**
 - **Technical Documentation**
-    - [[1. Model Overview|Technical-1]]
-    - [[2. Data|Technical-2]]
-    - [[3. Household Submodels|Technical-3]]
-    - [4. Model Parameters](Technical-4)
-    - [5. Model Calibration](Technical-5)
-    - [6. Model Validation](Technical-6)
-    - [7. Future Year Forecasts](Technical-7)
-    - [8. Model Reports](Technical-8)
+    - [[1. Model Overview|Ch-1-Model-Overview]]
+    - [[2. Data|Ch-2-Data]]
+    - [[3. Household Submodels|Ch-3-Household-Submodels]]
+    - [[4. Model Parameters|Ch-4-Model-Parameters]]
+    - [[5. Model Calibration|Ch-5-Model-Calibration]]
+    - [[6. Model Validation|Ch-6-Model-Validation]]
+    - [[7. Future Year Forecasts|Ch-7-Future-Year-Forecasts]]
+    - [[8. Model Reports|Ch-8-Model-Reports]]

@@ -1,5 +1,3 @@
-# Household Submodels
-
 The Household Submodels determine the makeup of households by zone from
 a set of ACS and PUMS data including the total number of occupied
 housing units, average and median income, and households by size, number

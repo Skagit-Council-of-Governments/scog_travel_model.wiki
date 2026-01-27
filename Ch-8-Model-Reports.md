@@ -1,5 +1,3 @@
-# Model Reports
-
 The updated model automatically produces summary reports for various
 regional and link-level statistics at the end of each model run.
 

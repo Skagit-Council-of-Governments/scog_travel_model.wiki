@@ -1,6 +1,3 @@
-
-# 1. Model Overview
-
 ## 3-Step Model Design
 
 The SCOG model uses an aggregate, trip-based, 3-step design that

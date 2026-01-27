@@ -1,5 +1,3 @@
-# Model Calibration
-
 ## Trip Generation Calibration
 
 Trip Generation rates were estimated from survey data and adjusted as

@@ -1,5 +1,3 @@
-# 2. Data
-
 ## Household Travel Survey
 
 A regional household travel survey is one of the best sources of data
