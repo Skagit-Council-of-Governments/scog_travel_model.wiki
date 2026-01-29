@@ -136,10 +136,10 @@ File | Description
 HHsize_income_2d_table.csv | Input table with household size x household income from PUMS
 HHsize_vehicles_2d_table.csv | Input table with household size x household number of vehicles from PUMS
 HHsize_workers_2d_table.csv | Input table with household size x number of workers from PUMS
-[HHSizeModel.csv](Data-Dictionary#Household-Size-Stratification-Curves) | Percentage of households of size (1, 2, 3, 4+) by average household size
-[IncomeModel.csv](Data-Dictionary#Household-Income-Stratification-Curves) | Percentage of households of income (<25k, 25-50k, 50-75k, >75k) by average household income, indexed to regional income
-[NumberOfWorkersModel_MNL.csv](Data-Dictionary#Household-Number-of-Workers-MNL-Model) | Model coefficients for classifying households by number of workers based on household size and income
-[NumberOfVehiclesModel_MNL.csv](Data-Dictionary#Household-Number-of-Vehicles-MNL-Model) | Model coefficients for classifying households by number of vehicles based on household size, income, and number of workers
+[HHSizeModel.csv](Data-Dictionary#household-size-stratification-curves) | Percentage of households of size (1, 2, 3, 4+) by average household size
+[IncomeModel.csv](Data-Dictionary#household-income-stratification-curves) | Percentage of households of income (<25k, 25-50k, 50-75k, >75k) by average household income, indexed to regional income
+[NumberOfWorkersModel_MNL.csv](Data-Dictionary#household-number-of-workers-mnl-model) | Model coefficients for classifying households by number of workers based on household size and income
+[NumberOfVehiclesModel_MNL.csv](Data-Dictionary#household-number-of-vehicles-mnl-model) | Model coefficients for classifying households by number of vehicles based on household size, income, and number of workers
 
 #### External
 
@@ -147,7 +147,7 @@ The External folder contains inputs for External model trips. The XX matrices in
 
 File | Description
 -- | --
-[Ext_Sta_Summary.csv](Data-Dictionary#External-Station-Summary) | Contains external auto trip inputs used in the model for each external station
+[Ext_Sta_Summary.csv](Data-Dictionary#external-station-summary) | Contains external auto trip inputs used in the model for each external station
 SCOG_Replica_XX_trips.omx | Base year XX matrix in OMX format, developed from Replica data 
 SCOG_base_XX_trips.omx | Base year XX matrix in OMX format, developed from passive data collected in 2019 (not used in model)
 
