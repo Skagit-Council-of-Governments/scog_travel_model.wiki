@@ -1,5 +1,7 @@
 # SCOG Travel Demand Model Wiki
 
+<img src="./media/image4.png" />
+
 ## User Guide
 
 This user guide is meant to assist users in setting up the SCOG model, making basic alterations to inputs, and creating and running scenarios. It also describes model outputs and generated reports.
@@ -8,8 +10,6 @@ This user guide is meant to assist users in setting up the SCOG model, making ba
 
 [Running the Model](SCOG-Model-User-Guide#Running-the-Model)
 
-[Model Inputs](SCOG-Model-User-Guide#Model-Inputs)
-
 [Model Parameters](SCOG-Model-User-Guide#Model-Parameters)
 
 [Model Outputs](SCOG-Model-User-Guide#Model-Outputs)
@@ -17,6 +17,8 @@ This user guide is meant to assist users in setting up the SCOG model, making ba
 [Scenario Creation](SCOG-Model-User-Guide#Creating-a-new-Scenario)
 
 [Loading a scenario](SCOG-Model-User-Guide#Loading-a-Scenario)
+
+[Data Dictionary](Data-Dictionary)
 
 ## Technical Documentation
 

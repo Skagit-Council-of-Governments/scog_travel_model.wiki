@@ -52,22 +52,37 @@
 | Field | Description | Data Type | Usage | 
 |-------|-------------|-----------|-------|
 | TypeNo | Link Type Number | Integer | Lookup |
+| TSysSet | Allowed Transport Systems (modes) | Selection | User-supplied (VISUM attribute) |
 | NumLanes | Number of Lanes by direction | Integer | User-supplied (VISUM attribute) |
 | ADD\_CAP | Additional Hourly Capacity  | Integer | User-supplied |
 | V0PrT | Free-flow Speed (mph) | Integer | User-supplied (VISUM attribute) |
-| CapPrT | Directional Capacity | Integer | Lookup from Link Type, used in previous assignment (tpyically OP)*  (VISUM attribute) |
+| t0 (PrTSys C) | Free-flow Travel Time for Car mode | Time | Calculated (VISUM attribute) |
+| CapPrT | Directional Capacity | Integer | Calculated per period, Lookup from Link Type, used in previous assignment (tpyically OP)*  (VISUM attribute) |
 | VolVehPrT(AP) | Assigned Volume (in Vehicles, Private Transport modes) | Float | Calculated, used in previous assignment (tpyically OP)  (VISUM attribute) |
 | AM\_CAP | AM Directional Capacity | Integer | Calculated |
 | PM\_CAP | PM Directional Capacity | Integer | Calculated |
 | OP\_CAP | OP Directional Capacity | Integer | Calculated |
 | PMPK\_CAP | PM Peak Hour Directional Capacity | Integer | Calculated |
-| AM\_SPEED | AM Congested Speed | Integer | Calculated |
-| PM\_SPEED | PM Congested Speed | Integer | Calculated |
-| OP\_SPEED | OP Congested Speed | Integer | Calculated |
-| PMPK\_SPEED | PM Peak Hour Congested Speed | Integer | Calculated |
-| AM\_VOL | AM Assigned Demand | Float | Calculated |
-| PM\_VOL | PM Assigned Demand | Float | Calculated |
-| OP\_VOL | OP Assigned Demand | Float | Calculated |
+| AM\_CSPEED | AM Congested Speed | Integer | Calculated |
+| PM\_CSPEED | PM Congested Speed | Integer | Calculated |
+| OP\_CSPEED | OP Congested Speed | Integer | Calculated |
+| PMPK\_CSPEED | PM Peak Hour Congested Speed | Integer | Calculated |
+| AM\_CTIME | AM Congested Time (from tCur) | Integer | Calculated |
+| PM\_CTIME | PM Congested Time (from tCur) | Integer | Calculated |
+| OP\_CTIME | OP Congested Time (from tCur) | Integer | Calculated |
+| PMPK\_CTIME | PM Peak Hour Congested Time (from tCur) | Integer | Calculated |
+| AM\_Auto\_Volume | AM Assigned Demand | Float | Calculated |
+| PM\_Auto\_Volume | PM Assigned Demand | Float | Calculated |
+| OP\_Auto\_Volume | OP Assigned Demand | Float | Calculated |
+| PMPK\_Auto\_Volume | PM Peak Hour Assigned Demand | Float | Calculated |
+| AM\_DC\_Ratio | AM Assigned Demand over Capacity Ratio | Float | Calculated |
+| PM\_DC\_Ratio | PM Assigned Demand over Capacity Ratio | Float | Calculated |
+| OP\_DC\_Ratio | OP Assigned Demand over Capacity Ratio | Float | Calculated |
+| PMPK\_DC\_Ratio | PM Peak Hour Assigned Demand over Capacity Ratio | Float | Calculated |
+| AM\_VHT | AM Vehicle Hours Traveled | Float | Calculated |
+| PM\_VHT | PM Vehicle Hours Traveled | Float | Calculated |
+| OP\_VHT | OP Vehicle Hours Traveled | Float | Calculated |
+| PMPK\_VHT | PM Peak Hour Vehicle Hours Traveled | Float | Calculated |
 | VOL\_CORR | Volume LOS Corridor ID | Integer | Flag for Reporting |
 | VOL\_CORR\_2 | Volume LOS Corridor ID (secondary)  | Integer | Flag for Reporting |
 | TT\_CORR | Travel Time LOS Corridor ID | Integer | Flag for Reporting |
