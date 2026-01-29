@@ -12,6 +12,11 @@ ACS data to determine the proportions of 1, 2, 3, and 4-plus person
 households in each zone, based on the zone’s average household size in
 the ACS.
 
+<figure>
+<img src="./media/hh-strat-curve.png" style="width:4.77379in;height:4.14065in" />
+</figure>
+
+
 ## Household Income
 
 The Household Income model uses a similar stratification curve method
@@ -23,6 +28,10 @@ Income 3 between \$50,000 and \$75,000, and Income 4 greater than
 to the regional average would have an index of 1 and based the
 stratification curve 55% of the households would be categorized as
 Income 4, 18% Income 3, 16% Income 2, and 11% Income 1.
+
+<figure>
+<img src="./media/income-strat-curve.png" style="width:4.77379in;height:4.14065in" />
+</figure>
 
 ## Workers per Household
 
@@ -37,6 +46,8 @@ alternative that can be used to calibrate the model to overall
 alternative shares (if known) and zeros represent the base alternative,
 typically the most common choice in the data.
 
+Table 3‑1: Number of Workers Model Parameters
+
 | Parameter            | 0 Worker Base | 1 Worker | 2 Workers | 3+ Workers |
 |----------------------|---------------|----------|-----------|------------|
 | **ASC**              | 0             | 2.93     | 3.68      | 3.20       |
@@ -49,13 +60,14 @@ typically the most common choice in the data.
 | **INC3 (\$50-75k)**  | 0             | -0.15    | -0.761    | -1.59      |
 | **INC4 (\>= \$75k)** | 0             | 0        | 0         | 0          |
 
-<span id="_Toc220074364" class="anchor"></span>Table 3‑1: Number of
-Workers Model Parameters
+
 
 ## Vehicles Available per Household
 
 Vehicles Available per Household is also determined using a multinomial
 logit (MNL) model.
+
+Table 3‑2: Number of Vehicles Model Parameters
 
 <table style="width:100%;">
 <colgroup>
@@ -187,6 +199,9 @@ and percent error refers to the percent difference from the target
 value. RMSE values below 30% indicate good fit with the Census data.
 Some individual choices within each model exceed this threshold, but
 each model’s overall fit is within the threshold.
+
+Table 3‑3: Household Submodel Validation
+
 
 |                Group                |  % RMSE |    % Error |
 |:-----------------------------------:|--------:|-----------:|

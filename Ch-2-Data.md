@@ -29,15 +29,6 @@ imputed income was used in the trip rate estimation but ultimately
 dropped from model trip generation for reasons discussed in section
 [4.1](Ch-4-Household-Submodels#trip-production-rates).
 
-## Road network
-
-The model road network was developed over previous modeling efforts in
-PTV Visum software and reviewed by SCOG and RSG for accurate speeds,
-functional class/link type, and number of traffic lanes.
-
-<img src="./media/image4.png"
-style="width:6.48472in;height:3.59407in" />
-
 ## Zone System
 
 The model zone system is shown in [Figure 1](#_Ref218601647) with

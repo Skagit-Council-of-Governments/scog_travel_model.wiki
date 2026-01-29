@@ -548,8 +548,7 @@ sequence and is effectively ignored.
 <figcaption><p><span id="_Ref64468550" class="anchor"></span>Figure 6:
 VISUM Junction Editor showing Turn Capacities and
 Delays</p></figcaption>
-<img src="./media/image9.png" style="width:4.77379in;height:4.14065in"
-alt="A screenshot of a computer AI-generated content may be incorrect." />
+<img src="./media/image9.png" style="width:4.77379in;height:4.14065in" />
 </figure>
 
 #### Two-way Stop Control
