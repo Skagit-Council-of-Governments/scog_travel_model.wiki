@@ -12,7 +12,7 @@ responses collected with the assistance of GPS or smartphone location
 typically result in higher reported household trip rates than older
 recall surveys. 14,657 trips were reported across 4,130 complete
 person-days and after processing results in an average trip rate of 8.16
-trips per household, which is reasonable.[<sup>1</sup](#footnotes) While the survey was
+trips per household, which is reasonable.[<sup>1</sup>](#footnotes) While the survey was
 delayed from 2020 to 2021 to limit the impact of the pandemic, COVID-19
 business restrictions, work-from-home policies, and reduced survey
 participation likely influenced the household travel survey.

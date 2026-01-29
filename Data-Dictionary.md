@@ -101,8 +101,6 @@ These variables can be changed while creating/editing modifications to the base 
 
 ### External Station Summary
 
-
-
 Path: SCOG_Model_2022\SharedData\External\Ext_Sta_Summary.csv
 
 | Field | Description | Data Type | Usage | 
@@ -110,19 +108,19 @@ Path: SCOG_Model_2022\SharedData\External\Ext_Sta_Summary.csv
 |NO| External Zone Number | Integer | Lookup |
 |Name| External Corridor Name | Text | Reference |
 |Notes| Additional Notes | Text | Reference |
-|AADT| Total Average Annual Daily Traffic count | Float | User-supplied Input |
-|Auto_AADT| Average Annual Daily Auto Traffic count | Float | User-supplied Input |
+|AADT| Total Average Annual Daily Traffic count | Float | Reference |
+|Auto_AADT| Average Annual Daily Auto Traffic count | Float | Reference |
 |Trk_AADT|  Average Annual Daily Truck Traffic count | Float | Not Used (No Truck fields are used) |
-|Auto_XX_O| Auto XX Origin Trips  | Float | Reference |
-|Auto_XX_D| Auto XX Destination Trips | Float | Reference |
-|Auto_XIIX_OD| Auto XI/IX Trips | Float | Reference |
+|Auto_XX_O| Auto XX Origin Trips  | Float | User-supplied Input |
+|Auto_XX_D| Auto XX Destination Trips | Float | User-supplied Input |
+|Auto_XIIX_OD| Auto XI/IX Trips | Float | User-supplied Input |
 |XI_W%| XI Work Share of XI/IX Trips | Float | User-supplied Input |
 |IX_W%| IX Work Share of XI/IX Trips | Float | User-supplied Input |
 |X_NW%| XI/IX Non-Work Share of XI/IX Trips | Float | User-supplied Input |
-|Auto_IX%| | | |
-|Auto_XX%| | | |
-|AutoXXO%| | | |
-|AutoXXD%| | | |
+|Auto_IX%| | | Unused |
+|Auto_XX%| | | Unused |
+|AutoXXO%| | | Unused |
+|AutoXXD%| | | Unused |
 |Auto_XX_O_Out| Grown Auto XX Origin Trips  | Float | Output |
 |Auto_XX_D_Out| Grown Auto XX Destination Trips  | Float | Output |
 |Auto_XIIX_OD_Out| Grown Auto XI/IX Trips  | Float | Output  |
@@ -158,6 +156,11 @@ Path: SCOG_Model_2022\SharedData\HH_Submodel\Parameters\NumberOfWorkersModel_MNL
 
 | Field | Description | Data Type | Usage | 
 |-------|-------------|-----------|-------|
+| Variable | Variable name or ASC | Text | Lookup |
+| Work0 | Work0 Coefficient | Float | Input Parameter|
+| Work1 | Work1 Coefficient | Float | Input Parameter|
+| Work2 | Work2 Coefficient | Float | Input Parameter|
+| Work3p | Work3p Coefficient | Float | Input Parameter|
 
 ### Household Number of Vehicles MNL Model
 
@@ -165,3 +168,8 @@ Path: SCOG_Model_2022\SharedData\HH_Submodel\Parameters\NumberOfVehiclesModel_MN
 
 | Field | Description | Data Type | Usage | 
 |-------|-------------|-----------|-------|
+| Variable | Variable name or ASC | Text | Lookup |
+| Veh0 | Veh0 Coefficient | Float | Input Parameter|
+| Veh1 | Veh1 Coefficient | Float | Input Parameter|
+| Veh2 | Veh2 Coefficient | Float | Input Parameter|
+| Veh3 | Veh3 Coefficient | Float | Input Parameter|
