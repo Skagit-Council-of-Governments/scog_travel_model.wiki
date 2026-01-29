@@ -11,15 +11,18 @@ traffic count, called percent error, and in terms of root mean square
 error (RMSE). Percent RMSE is the RMSE divided by the average observed
 count value and expressed as a percent.
 
-[Table 6‑1](#_Ref219451654) list the model RMSE versus FSUTMS acceptable
+[Table 6‑1](#table6-1) list the model RMSE versus FSUTMS acceptable
 and preferable thresholds by volume group. The model falls within the
-acceptable thresholds in all cases. [Table 6‑2](#_Ref219451641) lists
+acceptable thresholds in all cases. [Table 6‑2](#table6-2) lists
 the model percent error versus FSUTMS acceptable and preferable
 thresholds by volume group. The model falls within the preferable
-thresholds in all cases. [Table 6‑3](#_Ref219451643) lists the model
+thresholds in all cases. [Table 6‑3](#table6-3) lists the model
 percent error versus FSUTMS acceptable and preferable thresholds by
 functional classification. The model is within the preferable thresholds
 for all functional classes.
+
+<span id="table6-1" class="anchor"></span>Table 6‑1: RMSE
+Validation by Volume Group
 
 | Volume Range    | Model RMSE | Acceptable | Preferable |
 |-----------------|-----------:|-----------:|-----------:|
@@ -33,7 +36,7 @@ for all functional classes.
 | AADT \> 60k     |  *No Data* |         19 |         10 |
 | Areawide        |      43.75 |         45 |         35 |
 
-<span id="_Ref219451654" class="anchor"></span>Table 6‑1: RMSE
+<span id="table6-2" class="anchor"></span>Table 6‑2: Percent Error
 Validation by Volume Group
 
 | Volume Range    | Model Percent Error | Acceptable | Preferable |
@@ -46,8 +49,8 @@ Validation by Volume Group
 | AADT \> 75k     |           *No Data* |     +/- 10 |      +/- 5 |
 | Areawide        |               -1.18 |      +/- 5 |      +/- 2 |
 
-<span id="_Ref219451641" class="anchor"></span>Table 6‑2: Percent Error
-Validation by Volume Group
+<span id="table6-3" class="anchor"></span>Table 6‑3: Percent Error
+Validation by Functional Classification
 
 | Functional Class | Model Percent Error | Acceptable | Preferable |
 |------------------|--------------------:|-----------:|-----------:|
@@ -55,12 +58,11 @@ Validation by Volume Group
 | Arterials        |               -7.94 |     +/- 15 |     +/- 10 |
 | Collectors       |                0.14 |     +/- 25 |     +/- 20 |
 
-<span id="_Ref219451643" class="anchor"></span>Table 6‑3: Percent Error
-Validation by Functional Classification
+
 
 ## Counts vs Volumes
 
-The scatter plot in [Figure 8](#_Ref218602986) visually displays the
+The scatter plot in [Figure 8](#fig8) visually displays the
 individual link-level differences between model predicted volumes and
 observed traffic counts, where accurately predicted base year volumes
 are clustered around a diagonal line of y=x (in orange). The dotted line
@@ -71,10 +73,10 @@ The scatter plot was used in calibration to identify and investigate
 poorly performing outlier links.
 
 <figure>
+<figcaption><p><span id="fig8" class="anchor"></span>Figure 8:
+Daily Count vs Model Volume Scatterplot</p></figcaption>
 <img src="./media/image11.png"
 style="width:5.50694in;height:3.71389in" />
-<figcaption><p><span id="_Ref218602986" class="anchor"></span>Figure 8:
-Daily Count vs Model Volume Scatterplot</p></figcaption>
 </figure>
 
 ### Footnotes

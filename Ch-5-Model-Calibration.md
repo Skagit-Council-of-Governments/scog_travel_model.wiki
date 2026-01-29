@@ -25,7 +25,7 @@ screenline is captured in the analysis.
 
 TLFDs for each trip purpose in the model, household travel survey, and
 Replica data are shown below. Each graph shows the portion of trips by
-trip length in miles. [Table 5‑1](#_Ref219460736) presents the model
+trip length in miles. [Table 5‑1](#table5-1) presents the model
 average trip length compared to trip lengths from the survey data and
 obtained from Replica. Coincidence ratio refers to the overlap of TLFD
 curves, with 0.8 or 80% overlap considered well calibrated. Because only
@@ -37,7 +37,7 @@ Skagit County. Replica data was obtained to improve our understanding of
 these purposes.
 
 <table>
-<caption><p><span id="_Ref219460736" class="anchor"></span>Table 5‑1:
+<caption><p><span id="table5-1" class="anchor"></span>Table 5‑1:
 Average Trip Lengths and COincidence Ratios</p></caption>
 <colgroup>
 <col style="width: 16%" />
@@ -125,10 +125,10 @@ while additional screenlines were used for calibration purposes. [Figure
 7](#_Ref219460647) shows all screenlines evaluated in the model.
 
 <figure>
-<img src="./media/image10.png"
-style="width:6.48472in;height:3.69514in" />
 <figcaption><p><span id="_Ref219460647" class="anchor"></span>Figure 7:
 Screenlines and Traffic Count Locations</p></figcaption>
+<img src="./media/image10.png"
+style="width:6.48472in;height:3.69514in" />
 </figure>
 
 [Table 5‑2](#_Ref219459967) compares the volume against the observed
@@ -138,6 +138,9 @@ screenlines as uncounted links effectively bypass the screenline. New
 screenlines were created to ensure that screenlines iteratively improved
 through calibration, however RSG ultimately relied on the trip lengths
 and TLFD coincidence ratios to validate trip distribution.
+
+<span id="table5-2" class="anchor"></span>Table 5‑2: Screenline
+Results
 
 | Screenline                  | \# Counts | % Error | % RMSE |
 |:----------------------------|----------:|--------:|-------:|
@@ -150,8 +153,7 @@ and TLFD coincidence ratios to validate trip distribution.
 | **15 Anacortes**            |         7 |    3.08 |  26.41 |
 | **16 Outer Mount Vernon**   |         5 |  -21.62 |  51.28 |
 
-<span id="_Ref219459967" class="anchor"></span>Table 5‑2: SCREENLINE
-RESULTS
+
 
 ## Network Adjustments
 

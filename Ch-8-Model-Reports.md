@@ -14,16 +14,16 @@ per household.
 
 The Volume Corridor Summary applies the Florida DOT Quality/Level of
 Service[<sup>6</sup>](#footnotes) method to calculate average volumes and Level of Service
-(LOS) along each selected corridor shown in [Figure 9](#_Ref218602531).
+(LOS) along each selected corridor shown in [Figure 9](#figure-9).
 This method compares adjusted model volumes to maximum service volumes
 in the Generalized Service Volume Tables and returns the associated LOS
 grade on an A to F scale for the Daily and PM Peak volumes.
 
 <figure>
-<img src="./media/image12.png"
-style="width:6.48472in;height:3.69514in" />
 <figcaption><p><span id="_Ref218602531" class="anchor"></span>Figure 9:
 Selected Corridors</p></figcaption>
+<img src="./media/image12.png"
+style="width:6.48472in;height:3.69514in" />
 </figure>
 
 ## Travel Time Corridors
@@ -31,7 +31,10 @@ Selected Corridors</p></figcaption>
 The Travel Time Corridor Summary reports the ratio of congested to
 theoretical free-flow travel time for the same set of corridors as the
 Volume Corridor Summary and reports the corresponding level of service
-based on the thresholds shown in [Table 8‑1](#_Ref218692460).
+based on the thresholds shown in [Table 8‑1](#table8-1).
+
+<span id="table8-1" class="anchor"></span>Table 8‑1: Travel Time
+Ratio Level of Service Thresholds
 
 | Congested / Free-flow Travel time Ratio | Level of Service |
 |-----------------------------------------|------------------|
@@ -42,8 +45,7 @@ based on the thresholds shown in [Table 8‑1](#_Ref218692460).
 | \>2.50-3.32                             | E                |
 | \>=3.33                                 | F                |
 
-<span id="_Ref218692460" class="anchor"></span>Table 8‑1: Travel Time
-Ratio Level of Service Thresholds
+
 
 ### Footnotes
 

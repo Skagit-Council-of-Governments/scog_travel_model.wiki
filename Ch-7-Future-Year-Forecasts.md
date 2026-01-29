@@ -8,11 +8,13 @@ See [Chapter 2](Ch-2-Data#socioeconomic-data) for a summary of the future year s
 
 Future year road projects were created using Visum’s Scenario Management
 feature, where each road project is created as a separate modification.
-The projects listed in [Table 7‑1](#_Ref218603570) were selected from
+The projects listed in [Table 7‑1](#table7-1) were selected from
 the full set of regionally significant transportation projects where
 applicable to the model. Modeled projects typically include new or
 removed road segments, added or removed traffic lanes, and changes to
 functional classification and speed limit.
+
+<span id="table7-1" class="anchor"></span>Table 7‑1: List of Planned Road Projects
 
 | Modification Number | Code | Project Description |
 |:---|----|:---|
@@ -38,5 +40,4 @@ functional classification and speed limit.
 | 26 | 2050NB-Additions | Network edits that should be included in the 2050 Baseline. All built between 2022 and 2026 |
 | 27 | WSDOT-2 | SR20/Burlington to Sedro-Woolley Corridor Improvements. Roundabouts at Gardner, District Line and Collins |
 
-<span id="_Ref218603570" class="anchor"></span>Table 7‑1: List of
-Planned Road Projects
+

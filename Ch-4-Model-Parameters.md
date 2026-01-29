@@ -22,13 +22,16 @@ Non-Home-based trips into one dataset and a single NHB purpose yielded
 rates that aligned with our expectations.
 
 The final calibrated trip rates are applied per cross-classified
-household. [Table 4‑1](#_Toc220074365) lists the daily Home-based Work
+household. [Table 4‑1](#table4-1) lists the daily Home-based Work
 person trips per household by number of workers. [Table
-4‑2](#_Toc220074366) lists the daily Home-based Other person trips per
+4‑2](#table4-2) lists the daily Home-based Other person trips per
 household based on household size and number of vehicles available,
 where the number of vehicles does not exceed the number of persons.
-[Table 4‑3](#_Toc220074367) lists the daily Non-Home-based person trips
+[Table 4‑3](#table4-3) lists the daily Non-Home-based person trips
 per household, also by household size and number of vehicles.
+
+<span id="table4-1" class="anchor"></span>Table 4‑1: HBW Calibrated
+Trip Rates
 
 | Household Workers | Daily HBW Person Trips |
 |-------------------|------------------------|
@@ -37,7 +40,9 @@ per household, also by household size and number of vehicles.
 | 2 Workers         | 1.41                   |
 | 3+ Workers        | 2.73                   |
 
-<span id="_Toc220074365" class="anchor"></span>Table 4‑1: HBW Calibrated
+
+
+<span id="table4-2" class="anchor"></span>Table 4‑2: HBO Calibrated
 Trip Rates
 
 | HH Size       | Zero Vehicles | 1 Vehicle | 2 Vehicles | 3+ Vehicles |
@@ -47,7 +52,9 @@ Trip Rates
 | **3 Person**  | 0.325         | 3.705     | 3.232      | 3.232       |
 | **4+ Person** | 0.325         | 4.375     | 7.223      | 8.879       |
 
-<span id="_Toc220074366" class="anchor"></span>Table 4‑2: HBO Calibrated
+
+
+<span id="table4-3" class="anchor"></span>Table 4‑3: NHB Calibrated
 Trip Rates
 
 | HH Size       | Zero Vehicles | 1 Vehicle | 2 Vehicles | 3+ Vehicles |
@@ -57,8 +64,7 @@ Trip Rates
 | **3 Person**  | 0.316         | 3.993     | 3.551      | 3.551       |
 | **4+ Person** | 0.316         | 2.494     | 4.201      | 5.132       |
 
-<span id="_Toc220074367" class="anchor"></span>Table 4‑3: NHB Calibrated
-Trip Rates
+
 
 During calibration a factor of 0.9 was applied to trips produced in
 rural zones outside of an urban growth area and a factor of 1.3 was
@@ -73,7 +79,10 @@ RSG applied daily adjustment factors by trip purpose to scale these peak
 hour rates up to a daily rate. The factors were developed by balancing
 the attractions to the new model’s daily person trip productions. The
 adjustment factors and resulting effective rates are shown in [Table
-4‑4](#_Ref218677777).
+4‑4](#table4-4).
+
+<span id="table4-4" class="anchor"></span>Table 4‑4: Current Model
+Effective Daily Trip Attractions
 
 | Employment Category | HBW Trips | HBO Trips | NHB Trips |
 |:---|----|----|----|
@@ -87,8 +96,6 @@ adjustment factors and resulting effective rates are shown in [Table
 | **Agriculture, forestry, fishing, mining** | 0.3487 | 0.5113 | 0.6646 |
 | **Health care, social assistance** | 0.7920 | 3.3533 | 2.1493 |
 
-<span id="_Ref218677777" class="anchor"></span>Table 4‑4: Current Model
-Effective Daily Trip Attractions
 
 ## External Trip Model
 
@@ -96,11 +103,11 @@ External trips are generated as vehicle trips matching traffic counts at
 the external stations using Replica data to derive the share of trips by
 purpose. The internal ends of IX and XI trips are generated using trip
 rates borrowed from the SRTC model developed for Spokane. [Table
-4‑5](#_Ref219460339) describes the production and attraction
+4‑5](#table4-5) describes the production and attraction
 calculations for internal-external travel.
 
 <table>
-<caption><p><span id="_Ref219460339" class="anchor"></span>Table 4‑5:
+<caption><p><span id="table4-5" class="anchor"></span>Table 4‑5:
 External Trip Generation Rates</p></caption>
 <colgroup>
 <col style="width: 21%" />
@@ -152,11 +159,14 @@ zones.
 f(U) = U^{b}e^{(cU)}
 ```
 
-The b and c parameters are listed in [Table 4‑6](#_Ref219461691).
+The b and c parameters are listed in [Table 4‑6](#table4-6).
 Internal trip parameters were estimated from the household travel survey
 while external trip parameters were estimated from Replica data. Model
 trip lengths are compared to survey and Replica data in section
 [5.2](Ch-5-Model-Calibration#trip-distribution-calibration).
+
+<span id="table4-6" class="anchor"></span>Table 4‑6: Gravity Model
+Parameters
 
 | Trip Purpose       | B Parameter | C Parameter |
 |--------------------|------------:|------------:|
@@ -167,8 +177,7 @@ trip lengths are compared to survey and Replica data in section
 | **XI Work**        |        -3.8 |        0.09 |
 | **XI/IX Non-Work** |        -3.8 |       0.112 |
 
-<span id="_Ref219461691" class="anchor"></span>Table 4‑6: Gravity Model
-Parameters
+
 
 ## Time of Day and Directional Factors
 
@@ -176,14 +185,14 @@ The temporal distribution and direction (leaving vs. arriving at home)
 of trips observed in the household travel survey was used to develop
 factors to split trips into time of day periods and by direction. The
 daily trips are split into each time period and by direction using the
-shares in [Table 4‑7](#_Ref219366677). For example, 21% of daily
+shares in [Table 4‑7](#table4-7). For example, 21% of daily
 Home-based Work trips leave home in the AM period and 28% arrive home in
 the OP period. Non-Home-based trips are equally split by direction.
-[Table 4‑8](#_Ref219461342) lists the same factors for the
+[Table 4‑8](#table4-8) lists the same factors for the
 internal-external trip purposes.
 
 <table style="width:95%;">
-<caption><p><span id="_Ref219366677" class="anchor"></span>Table 4‑7:
+<caption><p><span id="table4-7" class="anchor"></span>Table 4‑7:
 Time of Day and Directional Factors for Internal Trips</p></caption>
 <colgroup>
 <col style="width: 13%" />
@@ -261,7 +270,7 @@ Time of Day and Directional Factors for Internal Trips</p></caption>
 </table>
 
 <table style="width:95%;">
-<caption><p><span id="_Ref219461342" class="anchor"></span>Table 4‑8:
+<caption><p><span id="table4-8" class="anchor"></span>Table 4‑8:
 Time of Day and DIrectional Factors for External Trips</p></caption>
 <colgroup>
 <col style="width: 13%" />
@@ -344,8 +353,12 @@ Auto mode share and occupancy factors were calculated from the *2021
 Skagit Travel Survey*[<sup>4</sup>](#footnotes) for each trip purpose to convert person trips
 to vehicle trips. Occupancy is the average number of occupants per
 vehicle trip, calculated as the total number of person trips divided by
-total vehicle trips. External trips are generated as vehicle trips and
+total vehicle trips. These mode share and occupancy factors are listed in [Table
+4‑9](#table4-9). External trips are generated as vehicle trips and
 do not use these factors.
+
+<span id="table4-9" class="anchor"></span>Table 4‑9: Auto Mode
+Share and Occupancy by Trip Purpose
 
 | Trip Purpose | Survey Auto Mode Share | Survey Auto Occupancy |
 |--------------|-----------------------:|----------------------:|
@@ -353,23 +366,23 @@ do not use these factors.
 | HBO          |                 0.8705 |                1.4900 |
 | NHB          |                 0.8927 |                1.2259 |
 
-<span id="_Toc220074373" class="anchor"></span>Table 4‑9: Auto Mode
-Share and Occupancy by Trip Purpose
 
 For external trips, auto occupancies were developed from Replica data to
 report total model person trips in the model summary. The external
 vehicle trips are multiplied by the auto occupancies in [Table
-4‑10](#_Ref219459672) to derive person trips. These rates were developed
+4‑10](#table4-10) to derive person trips. These rates were developed
 from a combination of household travel survey and Replica data.
 
-| sPurpose           | Auto Occupancy |
+<span id="table4-10" class="anchor"></span>Table 4‑10: External Trip
+Auto Occupancy Factors
+
+| Purpose           | Auto Occupancy |
 |--------------------|----------------|
 | **IX and XI Work** | 1.03           |
 | **IX/XI Non-Work** | 1.5            |
 | **XX**             | 1.8            |
 
-<span id="_Ref219459672" class="anchor"></span>Table 4‑10: External Trip
-Auto Occupancy Factors
+
 
 ## Assignment Parameters
 
@@ -389,11 +402,11 @@ type is associated with a specific Volume Delay Function (VDF) that is
 used to calculate congested mid-link travel time and delay given
 assigned demand over link capacity. The Link Types are grouped by
 functional class, capacity, and VDF parameters in [Table
-4‑11](#_Ref219363602). The A and C parameters are inputs to the volume
+4‑11](#table4-11). The A and C parameters are inputs to the volume
 delay function described below.
 
 <table style="width:100%;">
-<caption><p><span id="_Ref219363602" class="anchor"></span>Table 4‑11:
+<caption><p><span id="table4-11" class="anchor"></span>Table 4‑11:
 Capacity and VDF Parameters by Link Type</p></caption>
 <colgroup>
 <col style="width: 18%" />
@@ -477,14 +490,14 @@ Capacity and VDF Parameters by Link Type</p></caption>
 The VDFs specified in the model procedure parameters are Conical
 functions that result in increasing delays when assigned demand
 approaches link capacity. The Conical function is presented in [Equation
-1](#_Ref219362261). As with all static user equilibrium assignment
+1](#eq1). As with all static user equilibrium assignment
 models, assigned demand may exceed link capacity, resulting in
 increasingly excessive delay on heavily traveled links. The feedback
 mechanism allows for trip distribution to react to these delays
 potentially shifting trips to alternate destinations with shorter
 congested travel times.
 
-<span id="_Ref219362261" class="anchor"></span>Equation 1: Conical
+<span id="eq1" class="anchor"></span>Equation 1: Conical
 Volume Delay Function
 
 ``` math
@@ -532,11 +545,11 @@ Editor. Node capacity for all nodes is set to 9999 in the procedure
 sequence and is effectively ignored.
 
 <figure>
-<img src="./media/image9.png" style="width:4.77379in;height:4.14065in"
-alt="A screenshot of a computer AI-generated content may be incorrect." />
 <figcaption><p><span id="_Ref64468550" class="anchor"></span>Figure 6:
 VISUM Junction Editor showing Turn Capacities and
 Delays</p></figcaption>
+<img src="./media/image9.png" style="width:4.77379in;height:4.14065in"
+alt="A screenshot of a computer AI-generated content may be incorrect." />
 </figure>
 
 #### Two-way Stop Control

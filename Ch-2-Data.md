@@ -51,10 +51,10 @@ was reviewed to ensure that the level of network detail is supported by
 zone size (smaller zones can support a more detailed network).
 
 <figure>
-<img src="./media/image5.png"
-style="width:6.48472in;height:3.83611in" />
 <figcaption><p><span id="_Ref218601647" class="anchor"></span>Figure 1:
 Zone System</p></figcaption>
+<img src="./media/image5.png"
+style="width:6.48472in;height:3.83611in" />
 </figure>
 
 ## Road network
@@ -66,10 +66,10 @@ accurate speeds, functional class/link type, and number of traffic
 lanes.
 
 <figure>
-<img src="./media/image4.png"
-style="width:6.48472in;height:3.59407in" />
 <figcaption><p><span id="_Ref218601979" class="anchor"></span>Figure 2:
 Model links by Functional Classification</p></figcaption>
+<img src="./media/image4.png"
+style="width:6.48472in;height:3.59407in" />
 </figure>
 
 The model zones are connected to the street network by centroid
@@ -86,17 +86,17 @@ connectors near Anacortes where the network is particularly dense and
 Vernon.
 
 <figure>
-<img src="./media/image6.png"
-style="width:6.48472in;height:3.83611in" />
 <figcaption><p><span id="_Ref218602173" class="anchor"></span>Figure 3:
 Centroid Connectors near Anacortes</p></figcaption>
+<img src="./media/image6.png"
+style="width:6.48472in;height:3.83611in" />
 </figure>
 
 <figure>
-<img src="./media/image7.png"
-style="width:6.48472in;height:3.83611in" />
 <figcaption><p><span id="_Ref218602290" class="anchor"></span>Figure 4:
 Centroid Connectors near Mount Vernon</p></figcaption>
+<img src="./media/image7.png"
+style="width:6.48472in;height:3.83611in" />
 </figure>
 
 ## Traffic Counts
@@ -109,10 +109,10 @@ routes and an enhanced density of counts in the urban centers of
 Anacortes, Mount Vernon, Burlington, Sedro-Woolley.
 
 <figure>
-<img src="./media/image8.png" style="width:6.49236in;height:4.66389in"
-alt="A map of a city AI-generated content may be incorrect." />
 <figcaption><p><span id="_Ref218602433" class="anchor"></span>Figure 5:
 Traffic Count Locations</p></figcaption>
+<img src="./media/image8.png" style="width:6.49236in;height:4.66389in"
+alt="A map of a city AI-generated content may be incorrect." />
 </figure>
 
 ## Passive OD Data (2019)
@@ -153,8 +153,11 @@ The base year allocation and future year projections of population,
 households, and employment by sector was performed by consultant CAI for
 SCOG. After revising the zone system to better align with Census
 boundaries, SCOG also revised these socioeconomic datasets. [Table
-2‑1](#_Ref219451047) summarizes the model socioeconomic inputs for each
+2‑1](#table2-1) summarizes the model socioeconomic inputs for each
 scenario year.
+
+<span id="table2-1" class="anchor"></span>Table 2‑1: Regional
+Socioeconomic Data Summary
 
 | Scenario      | Households | Population | Employment |
 |---------------|-----------:|-----------:|-----------:|
@@ -162,8 +165,7 @@ scenario year.
 | **2045**      |     63,004 |    158,268 |     80,096 |
 | **2050**      |     65,162 |    163,664 |     85,076 |
 
-<span id="_Ref219451047" class="anchor"></span>Table 2‑1: Regional
-Socioeconomic Data Summary
+
 
 ### Footnotes
 
