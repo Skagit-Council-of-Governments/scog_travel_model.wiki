@@ -13,7 +13,7 @@ households in each zone, based on the zone’s average household size in
 the ACS.
 
 <figure>
-<img src="./media/hh-strat-curve.png" style="width:4.77379in;height:4.14065in" />
+<img src="./media/hhsize-strat-curve.png" style="width:4.77379in;height:4.14065in" />
 </figure>
 
 
