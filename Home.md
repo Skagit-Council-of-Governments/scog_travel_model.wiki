@@ -6,17 +6,17 @@
 
 This user guide is meant to assist users in setting up the SCOG model, making basic alterations to inputs, and creating and running scenarios. It also describes model outputs and generated reports.
 
-[Model Setup](SCOG-Model-User-Guide#Model-Setup)
+[Model Setup](SCOG-Model-User-Guide#model-setup)
 
-[Running the Model](SCOG-Model-User-Guide#Running-the-Model)
+[Running the Model](SCOG-Model-User-Guide#running-the-model)
 
-[Model Parameters](SCOG-Model-User-Guide#Model-Parameters)
+[Model Parameters](SCOG-Model-User-Guide#model-parameters)
 
-[Model Outputs](SCOG-Model-User-Guide#Model-Outputs)
+[Model Outputs](SCOG-Model-User-Guide#model-outputs)
 
-[Scenario Creation](SCOG-Model-User-Guide#Creating-a-new-Scenario)
+[Scenario Creation](SCOG-Model-User-Guide#creating-a-new-scenario)
 
-[Loading a scenario](SCOG-Model-User-Guide#Loading-a-Scenario)
+[Loading a scenario](SCOG-Model-User-Guide#loading-a-scenario)
 
 [Data Dictionary](Data-Dictionary)
 
