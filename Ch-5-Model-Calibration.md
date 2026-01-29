@@ -1,7 +1,7 @@
 ## Trip Generation Calibration
 
 Trip Generation rates were estimated from survey data and adjusted as
-described in section [4.1](Technical-4#trip-production-rates) above. During
+described in section [4.1](Ch-4-Model-Parameters#trip-production-rates) above. During
 calibration a factor of 0.9 was applied to trips produced in rural zones
 outside of an urban growth area and a factor of 1.3 was applied in urban
 zones to account for differences in travel behavior.

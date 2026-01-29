@@ -156,7 +156,7 @@ The b and c parameters are listed in [Table 4‑6](#_Ref219461691).
 Internal trip parameters were estimated from the household travel survey
 while external trip parameters were estimated from Replica data. Model
 trip lengths are compared to survey and Replica data in section
-[5.2](Technical-5#trip-distribution-calibration).
+[5.2](Ch-5-Model-Calibration#trip-distribution-calibration).
 
 | Trip Purpose       | B Parameter | C Parameter |
 |--------------------|------------:|------------:|
@@ -408,7 +408,7 @@ Capacity and VDF Parameters by Link Type</p></caption>
 <th>Typical Functional CLasses</th>
 <th><p>Capacity</p>
 <p>Vehicles per Hour Per Lane</p></th>
-<th>a parameter</th>
+<th>A parameter</th>
 <th>C parameter</th>
 </tr>
 </thead>
@@ -488,9 +488,11 @@ congested travel times.
 Volume Delay Function
 
 ``` math
-{t_{cur} = t_{0}\left( 2 + \sqrt{a^{2} \times (1 - sat)^{2} + b^{2}} - a \times (1 - sat) - b \right)
-}{b = \frac{2a - 1}{2a - 2}
-}{sat = \ \frac{q}{q_{\max} \times c}}
+{t_{cur} = t_{0}\left( 2 + \sqrt{a^{2} \times (1 - sat)^{2} + b^{2}} - a \times (1 - sat) - b \right)}
+
+{b = \frac{2a - 1}{2a - 2}}
+
+{sat = \ \frac{q}{q_{\max} \times c}}
 ```
 
 Where:

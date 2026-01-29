@@ -70,7 +70,7 @@ logit (MNL) model.
 <th>Parameter</th>
 <th>0 Vehicles</th>
 <th>1 Vehicle</th>
-<th><p>2 VehiCles</p>
+<th><p>2 Vehicles</p>
 <p>Base</p></th>
 <th>3+ Vehicles</th>
 </tr>
