@@ -1,4 +1,5 @@
 - **[[User Guide|SCOG-Model-User-Guide]]**
+- **[[Data Dictionary|Data-Dictionary]]**
 - **Technical Documentation**
     - [[1. Model Overview|Ch-1-Model-Overview]]
     - [[2. Data|Ch-2-Data]]

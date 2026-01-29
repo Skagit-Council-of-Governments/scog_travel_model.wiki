@@ -133,13 +133,13 @@ This folder contains parameters for use in the household submodel, the script fo
 
 File | Description
 -- | --
-HHsize_income_2d_table.csv | Input table with household size - household income breakdown from census data (PUMS)
-HHsize_vehicles_2d_table.csv | Input table with household size - household income breakdown from census data (PUMS)
-HHsize_workers_2d_table.csv | Input table with household size x number of workers from census data (PUMS)
-HHSizeModel.csv | Percentage of households of size (1, 2, 3, 4+) by average household size
-IncomeModel.csv | Percentage of households of income (<25k, 25-50k, 50-75k, >75k) by average household income, indexed to regional income
-NumberOfWorkersModel_MNL.csv | Model coefficients for classifying households by number of workers based on household size and income
-NumberOfVehiclesModel_MNL.csv | Model coefficients for classifying households by number of vehicles based on household size, income, and number of workers
+HHsize_income_2d_table.csv | Input table with household size x household income from PUMS
+HHsize_vehicles_2d_table.csv | Input table with household size x household number of vehicles from PUMS
+HHsize_workers_2d_table.csv | Input table with household size x number of workers from PUMS
+[HHSizeModel.csv](Data-Dictionary#Household-Size-Stratification-Curves) | Percentage of households of size (1, 2, 3, 4+) by average household size
+[IncomeModel.csv](Data-Dictionary#Household-Income-Stratification-Curves) | Percentage of households of income (<25k, 25-50k, 50-75k, >75k) by average household income, indexed to regional income
+[NumberOfWorkersModel_MNL.csv](Data-Dictionary#Household-Number-of-Workers-MNL-Model) | Model coefficients for classifying households by number of workers based on household size and income
+[NumberOfVehiclesModel_MNL.csv](Data-Dictionary#Household-Number-of-Vehicles-MNL-Model) | Model coefficients for classifying households by number of vehicles based on household size, income, and number of workers
 
 #### External
 
@@ -147,7 +147,7 @@ The External folder contains inputs for External model trips. The XX matrices in
 
 File | Description
 -- | --
-Ext_Sta_Summary.csv | Contains external auto trip inputs used in the model for each external station
+[Ext_Sta_Summary.csv](Data-Dictionary#External-Station-Summary) | Contains external auto trip inputs used in the model for each external station
 SCOG_Replica_XX_trips.omx | Base year XX matrix in OMX format, developed from Replica data 
 SCOG_base_XX_trips.omx | Base year XX matrix in OMX format, developed from passive data collected in 2019 (not used in model)
 
@@ -189,24 +189,11 @@ Many model outputs are stored within their respective Visum network objects. The
 
 ### Saved Outside Visum (Outputs Folder)
 
-During the Model_Runner.xml procedure sequence, the 'SCOG_Output_Processing.py' script is run. This script creates a timestamped folder named 'ModelRun_(DATE)-TIME' within the 'Outputs' folder to hold all model outputs from that run. This timestamped folder contains these subfolders:
-
-#### Model Reporting
-
-This folder contains csv files with summary statistics about different facets of the model. These include:
+During the Model_Runner.xml procedure sequence, the 'SCOG_Output_Processing.py' script is run. This script creates a timestamped folder named 'ModelRun_SCENARIO_DATE' within the 'Outputs' folder to hold all model outputs from that run. This timestamped folder contains CSV files with summary statistics and reports. These include:
 
 File | Description
 -- | --
-Matrix_Summary.csv | Contains the sum of all OD Demand matrices (no skims)
 Model_Summary.csv | Overall summary of various model statistics
-Total_Internal_Person_Trips_Summary.csv | Sum of internal person trips by purpose
-Vehicle_Trips_Matrices_Summary.csv | Sum of vehicle trips by period
-Vehicle_Trips_Summary.csv | Sum of vehicle trips by period, and internal vs. external
-
-The following reports are produced for defined corridors (using the ):
-
-File | Description
--- | --
 Travel_Time_Corridor_Summary.csv | Free-flow vs. Congested travel time and level of service for corridors in the model region
 Volume_Corridor_Summary.csv | Volumes and level of service for corridors in the model region
 
