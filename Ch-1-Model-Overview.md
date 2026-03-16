@@ -57,7 +57,7 @@ available.
 
 ## Model Enhancements
 
-### Visum Scenario Management and data integration
+### Visum Scenario Management and Data Integration
 
 This update overhauls the model and eliminates the need for an Excel
 workbook to input household and employment data by zone and run trip
@@ -76,7 +76,7 @@ makeup of households by size, income, workers, and vehicles available in
 each zone. Cross-classified households are then used in trip generation,
 allowing for greater specificity in trip rates.
 
-### Assignments for all Time Periods
+### Assignments for All Time Periods
 
 The updated model generates all person trips at the daily level before
 these trips are split and assigned by time period. This enhancement

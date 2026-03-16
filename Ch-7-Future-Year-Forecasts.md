@@ -2,6 +2,10 @@
 
 ## Future Year Socioeconomic Data
 
+The 2045 and 2050 socioeconomic forecasts were prepared by Community Attributes Inc. (CAI) with data from the Housing All Planning Tool (HAPT) developed by the Washington State Department of Commerce for population and housing unit growth. These projections use the net new housing need by area median income (AMI) band method, modified to reduce the new housing unit allocation for the 0-50% AMI band in rural areas and outside of urban growth boundaries.
+
+Employment forecasts were also developed by CAI
+
 See [Chapter 2](Ch-2-Data#socioeconomic-data) for a summary of the future year socioeconomic projections.
 
 ## Planned Road Projects
@@ -34,7 +38,7 @@ functional classification and speed limit.
 | 18 | SC-1 | MARINE DRIVE / ROSARIO ROAD / MARINE WYE DRIVE INTERSECTION IMPROVEMENTS - roundabouts |
 | 19 | SC-2 | COOK ROAD / I-5 INTERCHANGE VICINITY IMPROVEMENTS Add R turn lane to NB off ramp. Add EB travel lane |
 | 20 | SAM-1 | SR 20 - Campbell Lake Road - Intersection Improvements - add roundabout |
-| 21 | WSDOT-1 | I-5 Speed Limit Change - Increased to 70 btwn Chuckanut and Cook Rd exits |
+| 21 | WSDOT-1 | I-5 Speed Limit Change - Decreased to 60 mph btwn Chuckanut and Cook Rd exits |
 | 24 | SW-2 | Trail Road Improvements Phase 1 - construct new arterial and shared use path |
 | 25 | SC-3 | Make intersection improvements on Old Hwy 99 with Bow Hill Road/Prairie Road - roundabout |
 | 26 | 2050NB-Additions | Network edits that should be included in the 2050 Baseline. All built between 2022 and 2026 |

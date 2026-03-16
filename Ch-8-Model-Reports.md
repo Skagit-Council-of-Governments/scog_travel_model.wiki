@@ -22,7 +22,7 @@ grade on an A to F scale for the Daily and PM Peak volumes.
 <figure>
 <figcaption><p><span id="_Ref218602531" class="anchor"></span>Figure 9:
 Selected Corridors</p></figcaption>
-<img src="./media/image12.png"
+<img src="./media/volcorridors.png"
 style="width:6.48472in;height:3.69514in" />
 </figure>
 

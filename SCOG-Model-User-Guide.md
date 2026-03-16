@@ -21,7 +21,7 @@ The model was built and tested on a server running Windows Server 2016 with 2x I
 
 ### Downloading the Model
 
-The model is maintained by RSG in a public [GitHub repository](https://github.com/RSGInc/scog_model) which allows for multiple developers to work on the project simultaneously and roll back to a previous working version.
+The model is maintained in SCOG's public [GitHub repository](https://github.com/Skagit-Council-of-Governments/scog_travel_model) which allows for multiple developers to work on the project simultaneously and roll back to a previous working version.
 
 To keep track of your local changes and allow pushing your changes back to GitHub, we recommend using [GitHub Desktop](https://desktop.github.com/download/) software.
 
@@ -29,7 +29,7 @@ To keep track of your local changes and allow pushing your changes back to GitHu
 
 [[/images/GitHub-Clone.png | Screenshot of GitHub Desktop while Cloning a repository]]
 
-After installing and launching the software, click **File** then **Clone Repository**. Either search for "scog_model" or click on URL and paste the repository URL `https://github.com/RSGInc/scog_model/` into the text box. Choose a location for the files on your PC and click Clone. The files will download and Git will start tracking added, changed, and removed files.
+After installing and launching the software, click **File** then **Clone Repository**. Either search for "scog_travel_model" or click on URL and paste the repository URL `https://github.com/Skagit-Council-of-Governments/scog_travel_model` into the text box. Choose a location for the files on your PC and click Clone. The files will download and Git will start tracking added, changed, and removed files.
 
 After cloning, users will have a clean version of the repository with no local changes.
 
@@ -39,7 +39,7 @@ With GitHub Desktop, you may see new changes available in the repository next to
 
 **2. Static File Download**
 
-If not using GitHub, the static model files are available as a zip file from the [Releases page](https://github.com/RSGInc/scog_model/releases) (latest stable version used for deliverables) or from the repository home page by clicking on the green Code button, then Download ZIP (this downloads the latest version).
+If not using GitHub, the static model files are available as a zip file from the [Tags page](https://github.com/Skagit-Council-of-Governments/scog_travel_model/tags) (stable versions provided as deliverables are tagged with version numbers) or from the repository home page by clicking on the green Code button, then Download ZIP (this downloads the latest version).
 
 [[/images/GitHub-Download.png | Screenshot of GitHub website downloading latest code ZIP]]
 
@@ -66,7 +66,6 @@ The `1-Inputs_Preparation` folder contains Python notebooks used to process surv
 |SCOG_Model_2022Base.ver | Visum Base version file (do not edit) |
 |VISUMProject.pfd | Visum project settings|
 
-Double-click **SCOG_Model_2022.vpdbx** to launch the Visum project. Users should avoid opening or editing the base version file (SCOG_Model_2022Base.ver) as this can corrupt the project.
 
 ## Running the Model in Visum 2024
 
@@ -167,9 +166,9 @@ The SCOG model uses several Python scripts to customize model processes that can
 
 Script | Description
 -- | --
-Calc_Skim_Gap.py | Calculates the skim gap in the network to determine if the assignment feedback loop should be followed
+Calc_Skim_Gap.py | Calculates the difference in travel time skims of the network to determine if the assignment feedback loop should continue
 Calrep.py | Calculates percent error, root mean squared error (RMSE), and other statistics for links with traffic counts
-HH_SubModel.py | Breaks households out by size, income, and workers, with double and triple distributions as well
+HH_SubModel.py | Breaks households out by size, income, and workers, including 2- and 3-way joint distributions
 Prep_ExternalModel.py | Grows external trips (IX, XI, and XX) based on annual growth factors
 TLFD.py | Calculates trip length frequency distributions for model calibration
 VMTReport.py | Calculates model VMT by Functional Class

@@ -101,10 +101,12 @@ Effective Daily Trip Attractions
 
 External trips are generated as vehicle trips matching traffic counts at
 the external stations using Replica data to derive the share of trips by
-purpose. The internal ends of IX and XI trips are generated using trip
-rates borrowed from the SRTC model developed for Spokane. [Table
-4‑5](#table4-5) describes the production and attraction
-calculations for internal-external travel.
+purpose. Workers who live within Skagit County and commute to another county
+compose the Internal-External (IX) work trip market while non-residents 
+form the External-Internal (XI) work trip market. The internal 
+ends of IX and XI trips are generated using trip rates borrowed from the 
+SRTC model developed for Spokane. [Table 4‑5](#table4-5) describes the 
+production and attraction calculations for internal-external travel.
 
 <table>
 <caption><p><span id="table4-5" class="anchor"></span>Table 4‑5:
@@ -380,7 +382,7 @@ Auto Occupancy Factors
 |--------------------|----------------|
 | **IX and XI Work** | 1.03           |
 | **IX/XI Non-Work** | 1.5            |
-| **XX**             | 1.8            |
+| **External-External (XX)** | 1.8    |
 
 
 
@@ -396,8 +398,8 @@ driver may change paths without incurring a greater travel impedance.
 
 ### Link Capacities
 
-The 2018 model carried forward 30 link types with variations for
-functional class and capacity in vehicles per lane, per hour. Each link
+The model carries forward 30 link types from the prior model with variations 
+for functional class and capacity in vehicles per lane, per hour. Each link
 type is associated with a specific Volume Delay Function (VDF) that is
 used to calculate congested mid-link travel time and delay given
 assigned demand over link capacity. The Link Types are grouped by
@@ -532,7 +534,8 @@ calculating the level of service using detailed junction geometry and
 various control strategies. Since ICA is more complex, it is typically
 not used.
 
-In most cases, the 2012 model uses turn delays. At nodes where turns are
+In most cases, the model uses turn delays carried forward from the 
+prior SCOG model. At nodes where turns are
 permitted, the procedure sequence sets capacity for each turn from the
 defined capacity in Turn Standards, based on adjacent link capacity and
 major flows. Typically, through traffic on the higher volume or higher
@@ -557,10 +560,9 @@ Intersection nodes with two-way stop traffic control use node capacity.
 For these nodes, the capacity defined in Turn Standards is 9999 and
 effectively ignored. The procedure sequence selects two-way stop nodes
 and sets the node capacity to 2x the highest capacity of the adjacent
-links. According to the 2012 model documentation, this delay should only
-be applied to the intersection approaches with stop signs, which should
-have the “TModel delay link for turns” set to 1. Other approaches should
-have this attribute set to 0.
+links. To apply two-way stop control, the user should ensure that the 
+minor link approaches with stop signs shouldhave the “TModel delay link 
+for turns” set to 1. Other approaches should have this attribute set to 0.
 
 ### Model Feedback
 

@@ -30,11 +30,11 @@ average trip length compared to trip lengths from the survey data and
 obtained from Replica. Coincidence ratio refers to the overlap of TLFD
 curves, with 0.8 or 80% overlap considered well calibrated. Because only
 Skagit residents are included in the survey, this dataset is not
-applicable to the XI Work purpose representing non-residents commuting
-into Skagit County from outside the region. Similarly, survey IX/XI
-Non-Work and XX trips do not capture all markets traveling through
-Skagit County. Replica data was obtained to improve our understanding of
-these purposes.
+applicable to the External-Internal (XI) Work purpose representing non-residents 
+commuting into Skagit County from outside the modeled region. Similarly, survey IX/XI
+Non-Work and External-External (XX) trips do not capture all markets traveling through
+Skagit County. Replica data for the model TAZs and external catchments was obtained 
+to improve our understanding of these purposes.
 
 <table>
 <caption><p><span id="table5-1" class="anchor"></span>Table 5‑1:
@@ -121,19 +121,18 @@ Average Trip Lengths and COincidence Ratios</p></caption>
 #### Screenlines
 
 Screenlines from the 2018 model were retained for 2022 model validation
-while additional screenlines were used for calibration purposes. [Figure
-7](#_Ref219460647) shows all screenlines evaluated in the model.
+while additional screenlines were added for calibration purposes. [Figure
+7](#_Ref219460647) shows the location of 8 screenlines plus count locations in red.
 
 <figure>
 <figcaption><p><span id="_Ref219460647" class="anchor"></span>Figure 7:
 Screenlines and Traffic Count Locations</p></figcaption>
-<img src="./media/image10.png"
+<img src="./media/screenlines.png"
 style="width:6.48472in;height:3.69514in" />
 </figure>
 
 [Table 5‑2](#_Ref219459967) compares the volume against the observed
-counts for 8 of the screenlines where there are at least 3 traffic count
-locations along the screenline. Count coverage is critical to evaluating
+counts for the 8 screenlines shown in the map above. Count coverage is critical to evaluating
 screenlines as uncounted links effectively bypass the screenline. New
 screenlines were created to ensure that screenlines iteratively improved
 through calibration, however RSG ultimately relied on the trip lengths

@@ -17,7 +17,7 @@ delayed from 2020 to 2021 to limit the impact of the pandemic, COVID-19
 business restrictions, work-from-home policies, and reduced survey
 participation likely influenced the household travel survey.
 
-### Survey re-processing for Income Imputation
+### Survey Re-processing for Income Imputation
 
 While processing the survey to support this model development effort,
 RSG found that 77 households refused to provide their household income,
@@ -48,6 +48,21 @@ Zone System</p></figcaption>
 style="width:6.48472in;height:3.83611in" />
 </figure>
 
+Note that the zone system does not extend to the full Skagit County area, omitting Guemes, Cypress, Sinclair, and Vendovi Islands in the northwest corner of the county boundary and much of the area southeast of Clear Lake, including Lake Cavanaugh. 
+Therefore, the number of occupied housing units in the model will not sum to the county total,
+but these areas were accounted for in the socioconomic data allocation process. The sum of socioeconomic 
+data allocated to "TAZ 0" outside of the model area is presented in [Table
+2‑1](#table2-1).
+
+<span id="table2-1" class="anchor"></span>Table 2‑1: Non-modeled Area
+Socioeconomic Data Summary
+
+|Statistic| Base Year<br/> <small>Sum Outside Modeled Area</small> |
+|----------------------------|------:|
+| **Total Housing Units**    | 2,413 |
+| **Occupied Housing Units** | 1,188 |
+| **Population**             | 2,620 |
+
 ## Road network
 
 The model road network is shown in [Figure 2](#_Ref218601979) symbolized
@@ -72,20 +87,20 @@ traffic physically accesses the network, avoid creating shortcuts across
 physical barriers, and the length of connectors should roughly align to
 the average travel distance (and time) from points within the zone to
 the nearby road network. [Figure 3](#_Ref218602173) shows the centroid
-connectors near Anacortes where the network is particularly dense and
-[Figure 4](#_Ref218602290) shows the centroid connectors near Mount
+connectors in Anacortes where the network is particularly dense and
+[Figure 4](#_Ref218602290) shows the centroid connectors in Mount
 Vernon.
 
 <figure>
 <figcaption><p><span id="_Ref218602173" class="anchor"></span>Figure 3:
-Centroid Connectors near Anacortes</p></figcaption>
+Centroid Connectors in Anacortes</p></figcaption>
 <img src="./media/image6.png"
 style="width:6.48472in;height:3.83611in" />
 </figure>
 
 <figure>
 <figcaption><p><span id="_Ref218602290" class="anchor"></span>Figure 4:
-Centroid Connectors near Mount Vernon</p></figcaption>
+Centroid Connectors in Mount Vernon</p></figcaption>
 <img src="./media/image7.png"
 style="width:6.48472in;height:3.83611in" />
 </figure>
@@ -97,7 +112,7 @@ along model links and spatially joined to network link identifiers. The
 links with available count data are highlighted in red in [Figure
 5](#_Ref218602433). The count data provides good coverage along state
 routes and an enhanced density of counts in the urban centers of
-Anacortes, Mount Vernon, Burlington, Sedro-Woolley.
+Anacortes, Mount Vernon, Burlington, and Sedro-Woolley.
 
 <figure>
 <figcaption><p><span id="_Ref218602433" class="anchor"></span>Figure 5:
@@ -141,16 +156,16 @@ inputs to the household submodels described in Chapter
 ## Socioeconomic Data
 
 The base year allocation and future year projections of population,
-households, and employment by sector was performed by consultant CAI for
-SCOG. After revising the zone system to better align with Census
+occupied housing units (households), and employment by sector was performed 
+by consultant CAI for SCOG. After revising the zone system to better align with Census
 boundaries, SCOG also revised these socioeconomic datasets. [Table
-2‑1](#table2-1) summarizes the model socioeconomic inputs for each
+2‑2](#table2-2) summarizes the model socioeconomic inputs for each
 scenario year.
 
-<span id="table2-1" class="anchor"></span>Table 2‑1: Regional
+<span id="table2-2" class="anchor"></span>Table 2‑2: Regional
 Socioeconomic Data Summary
 
-| Scenario      | Households | Population | Employment |
+| Scenario      | Occupied Housing Units | Population | Employment |
 |---------------|-----------:|-----------:|-----------:|
 | **2022 Base** |     49,919 |    128,635 |     59,572 |
 | **2045**      |     63,004 |    158,268 |     80,096 |
@@ -161,7 +176,7 @@ Socioeconomic Data Summary
 ### Footnotes
 
 1. Typical MPO model household trip rates range from 7.0 to 11.5
-    trips per household according to *NCHRP Report 716 Travel Demand
-    Forecasting: Parameters and Techniques* (2012).
+    trips per household according to [NCHRP Report 716 Travel Demand
+    Forecasting: Parameters and Techniques (2012)](https://www.nationalacademies.org/read/14665).
 
 2. RSG, prepared for Skagit Council of Governments. [Passive Data Overview: Technical Report.](documents/Skagit_Passive_Data_Overview.pdf) October 2020.
