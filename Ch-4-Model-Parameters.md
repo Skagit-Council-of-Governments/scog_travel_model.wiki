@@ -504,9 +504,13 @@ Volume Delay Function
 
 ``` math
 {t_{cur} = t_{0}\left( 2 + \sqrt{a^{2} \times (1 - sat)^{2} + b^{2}} - a \times (1 - sat) - b \right)}
+```
 
+``` math
 {b = \frac{2a - 1}{2a - 2}}
+```
 
+``` math
 {sat = \ \frac{q}{q_{\max} \times c}}
 ```
 
@@ -588,4 +592,4 @@ $`T_{feedback,n} = 0.4*T_{feedback,\ \ n - 1} + 0.6*T_{Cur,n}`$
 ### Footnotes
 
 3. [ITE Trip Generation](https://www.ite.org/technical-resources/topics/trip-and-parking-generation/)
-4. RSG, prepared for Skagit Council of Governments. 2021 Skagit Travel Survey: Final Report. June 2022.
+4. RSG, prepared for Skagit Council of Governments. [2021 Skagit Travel Survey: Final Report.](./documents/Skagit_HTS_Final_Report_Methodology_Analysis_CLEAN.pdf) June 2022.
