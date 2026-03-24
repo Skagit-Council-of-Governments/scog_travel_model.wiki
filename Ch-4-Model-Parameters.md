@@ -8,10 +8,28 @@ only households making work trips were included in the dataset.
 The Home-based Other trip rate was initially estimated from household
 survey data for cross-classified households by size and income. However,
 there was a weak and illogical relationship between income and
-trip-making behavior in the survey data. We would expect higher-income
-households to make more trips than lower-income households. This
-prompted a shift to cross-classified rates using household size and
-vehicles available instead.
+trip-making behavior in the survey data. Households with annual incomes less 
+than $50,000 made about the same number of HBO trips at 3.5 per day while 
+households earning between $50,000 and $75,000 made more than 5.1 HBO trips per day.
+Households earning greater than $75,000, which is the majority of households 
+in the region, made only 4 trips per day. While we would typically expect higher-income
+households to make more trips than lower-income households, pandemic effects may 
+have impacted these rates. During the pandemic, higher-income households could have 
+avoided making unnecessary trips or shifted to grocery and food delivery, reducing 
+HBO trip-making. At the same time, work from home policies were widely adopted. 
+The survey shows about 7% of households making less than $75,000 had a worker with the 
+option to work from home at least 2 days per week while 24% of households making more 
+than $75,000 had a worker with this option. Households with any worker who had the 
+option to work form home made about 0.5 fewer HBO trips per day overall. For households 
+making less than $75,000, those with a work from home option made 1.5 fewer HBO trips per 
+day. For households making greater than $75,000, there was no difference in HBO trips 
+regardless of work from home status. Thus, work from home policies do not explain the 
+lack of trip-making by higher-income households as this option was available to more 
+higher-income households but had a bigger impact on trip-making for lower-income 
+households. This disconnect between income and behavior prompted a shift 
+to cross-classified rates using household size and vehicles available, because we found 
+more logical relationships where larger households with sufficient vehicles for each adult 
+made more trips.
 
 RSG initially estimated Non-Home-based trips separately on Work tours
 and on Other tours to add more granularity to the non-Home-based trips
