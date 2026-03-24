@@ -2,9 +2,13 @@
 
 ## Future Year Socioeconomic Data
 
-The 2045 and 2050 socioeconomic forecasts were prepared by Community Attributes Inc. (CAI) with data from the Housing All Planning Tool (HAPT) developed by the Washington State Department of Commerce for population and housing unit growth. These projections use the net new housing need by area median income (AMI) band method, modified to reduce the new housing unit allocation for the 0-50% AMI band in rural areas and outside of urban growth boundaries.
+The 2045 and 2050 socioeconomic forecasts were prepared by Community Attributes Inc. (CAI).
 
-Employment forecasts were also developed by CAI
+**Population forecasts** are based on the Washington State Office of Financial Management (OFM) Medium 2045 population projection for Skagit county. The countywide total was allocated to Urban Growth Areas (UGAs) based on historical growth rates and then extended to 2050. Population forecasts were allocated to TAZs based on a combination of 2023 population, residential built area, population growth rate, available residential zoned land area, percent of residential built area occupied by multifamily housing, and water main volume (listed from higher to lower weight).
+
+**Housing unit forecasts** use data from the Housing All Planning Tool (HAPT) developed by the Washington State Department of Commerce for population and housing unit growth. These project the net new housing need by area median income (AMI) band, modified to reduce the new housing unit allocation for the 0-50% AMI band in rural areas and outside of urban growth boundaries. Net new housing units are calculated by subtracting existing housing units in each UGA. Housing unit projections were extended to 2050 and allocated to TAZs based on the number of exisiting housing units and projected housing unit growth based on typical population per housing unit.
+
+**Employment forecasts** are based on growth rates for UGAs by sector developed from Washington State Employment Security Department's 2025 and 2030 forecasts. The growth rates were applied to countywide employment totals obtained from the Bureau of Labor Statistics Quarterly Census of Employment and Wages (QCEW) plus self-employment totals from U.S. Census Bureau Non-employer Statistics. UGA totals are distributed to employment sectors based on historical growth. Employment was then allocated to TAZs using a combination of 2021 employment, non-residential building square footage, non-residential zoned land area, historical employment growth, and water main volume (listed from higher to lower weight).
 
 See [Chapter 2](Ch-2-Data#socioeconomic-data) for a summary of the future year socioeconomic projections.
 
