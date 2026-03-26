@@ -52,7 +52,7 @@ The `1-Inputs_Preparation` folder contains Python notebooks used to process surv
 | File/Folder | Purpose |
 |--|--|
 | :file_folder: Backups | Visum version file backups |
-| :file_folder: Comparisons | Visum |
+| :file_folder: Comparisons | Visum comparisons (between scenarios) |
 | :file_folder: GlobalLayouts | Visum layout files |
 | :file_folder: GridLayouts | Visum layout files |
 | :file_folder: Modifications | Visum modification files|
