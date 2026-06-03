@@ -1,5 +1,7 @@
 ## Training Videos
 
+Training videos are hosted on the main model repository in [2-Training-Videos](https://github.com/Skagit-Council-of-Governments/scog_travel_model/tree/main/2-Training-Videos) and can be downloaded using the links below.
+
 [**Part 1** Model Overview and Installation](https://raw.githubusercontent.com/Skagit-Council-of-Governments/scog_travel_model/main/2-Training-Videos/training-1-overview.mp4)
 
 [**Part 2** Scenario Management](https://raw.githubusercontent.com/Skagit-Council-of-Governments/scog_travel_model/main/2-Training-Videos/training-2-scenario-manager.mp4)
