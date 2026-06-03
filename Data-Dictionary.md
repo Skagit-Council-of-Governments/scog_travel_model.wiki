@@ -57,8 +57,8 @@
 | ADD\_CAP | Additional Hourly Capacity  | Integer | User-supplied |
 | V0PrT | Free-flow Speed (mph) | Integer | User-supplied (VISUM attribute) |
 | t0 (PrTSys C) | Free-flow Travel Time for Car mode | Time | Calculated (VISUM attribute) |
-| CapPrT | Directional Capacity | Integer | Calculated per period, Lookup from Link Type, used in previous assignment (tpyically OP)*  (VISUM attribute) |
-| VolVehPrT(AP) | Assigned Volume (in Vehicles, Private Transport modes) | Float | Calculated, used in previous assignment (tpyically OP)  (VISUM attribute) |
+| CapPrT | Directional Capacity | Integer | Calculated per period, Lookup from Link Type, used in previous assignment (typically OP)*  (VISUM attribute) |
+| VolVehPrT(AP) | Assigned Volume (in Vehicles, Private Transport modes) | Float | Calculated, used in previous assignment (typically OP)  (VISUM attribute) |
 | AM\_CAP | AM Directional Capacity | Integer | Calculated |
 | PM\_CAP | PM Directional Capacity | Integer | Calculated |
 | OP\_CAP | OP Directional Capacity | Integer | Calculated |
