@@ -17,3 +17,7 @@ Training videos are hosted on the main model repository in [2-Training-Videos](h
 [**Part 7** Flow Bundle and Junction Editor](https://raw.githubusercontent.com/Skagit-Council-of-Governments/scog_travel_model/main/2-Training-Videos/training-7-flow-bundle-junction-editor.mp4)
 
 [**Part 8** Junction Editor (continued) and POIs](https://raw.githubusercontent.com/Skagit-Council-of-Governments/scog_travel_model/main/2-Training-Videos/training-8-junction-editor-and-pois.mp4)
+
+## Stakeholder Presentation
+
+[Model Stakeholder Presentation (slides)](https://raw.githubusercontent.com/Skagit-Council-of-Governments/scog_travel_model/main/2-Training-Videos/SCOG-Model-Stakeholder-Presentation.pptx)
