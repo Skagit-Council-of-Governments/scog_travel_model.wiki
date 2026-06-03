@@ -22,7 +22,7 @@ This user guide is meant to assist users in setting up the SCOG model, making ba
 
 ## Training Videos
 
-[Watch Recorded Training Session](training/Videos)
+[Watch Recorded Training Session](./training/Videos)
 
 
 ## Technical Documentation
