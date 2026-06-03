@@ -2,7 +2,7 @@
 
 ### Part 1: Model Overview and Installation
 
-[[SCOG Training 1 - Overview and Install.mp4]]
+[Part 1: Model Overview and Installation](SCOG Training 1 - Overview and Install.mp4)
 
 ### Part 2: Scenario Management
 
