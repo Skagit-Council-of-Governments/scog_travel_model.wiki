@@ -2,7 +2,11 @@
 
 ### Part 1: Model Overview and Installation
 
-[Part 1 Model Overview and Installation](SCOG-Training-1---Overview-and-Install.mp4)
+[Part 1 Model Overview and Installation](training-1-overview.mp4)
+
+[Part 2 Scenario Management](training-2-scenario-manager.mp4)
+
+[Part 3 Network Scenario Demo](training-3-network-scenario-demo.mp4)
 
 ### Part 2: Scenario Management
 
