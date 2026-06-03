@@ -20,6 +20,11 @@ This user guide is meant to assist users in setting up the SCOG model, making ba
 
 [Data Dictionary](Data-Dictionary)
 
+## Training Videos
+
+[Watch Recorded Training Session](training/Videos)
+
+
 ## Technical Documentation
 
 [**Chapter 1** Model Overview](Ch-1-Model-Overview)
